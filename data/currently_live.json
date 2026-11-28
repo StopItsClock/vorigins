@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T07:20:10Z",
+  "updated_at": "2026-11-28T22:50:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Queen's Domain",
+      "login": "banana_ramajama",
+      "started_at": "2026-11-28T22:49:44Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "Im in the Queen's Domain | I'm pretty stupid | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    }
+  },
   "login_updates": {}
 }
