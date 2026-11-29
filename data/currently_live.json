@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T19:30:10Z",
+  "updated_at": "2026-11-29T20:00:10Z",
   "poll_seconds": 300,
   "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Queen's Domain",
+      "login": "banana_ramajama",
+      "started_at": "2026-11-29T19:57:37Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "The queen's domain is literally just a godaddy url | Maybe I'm not as stupid | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    },
     "886081934": {
       "display_name": "wiltedIrony",
       "game_name": "Co-working & Studying",
@@ -11,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wiltedirony-{width}x{height}.jpg",
       "title": "I survived the illness time to work | !discord !d20 !clip [ENG/ARA]",
       "url": "https://www.twitch.tv/wiltedirony"
+    },
+    "1166441997": {
+      "display_name": "VexaraTV",
+      "game_name": "Warframe",
+      "login": "vexaratv",
+      "started_at": "2026-11-29T19:59:00Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
+      "title": "[ plat giveawayt ] 18+ SNUGGLE UP W/ COCOA AND WEEKLY RUNS ┊Warframe ┊ !discord !throne !ign !tawawa",
+      "url": "https://www.twitch.tv/vexaratv"
     }
   },
   "login_updates": {}
