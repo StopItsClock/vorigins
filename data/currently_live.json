@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T20:45:09Z",
+  "updated_at": "2026-11-29T20:50:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shivarosebloom-{width}x{height}.jpg",
       "title": "🌹[Dark Souls 2] Yes I ate moldy cheese and yes I am making it blue and VV's problem",
       "url": "https://www.twitch.tv/shivarosebloom"
+    },
+    "110867034": {
+      "display_name": "VVDragon_",
+      "game_name": "Dark Souls II",
+      "login": "vvdragon_",
+      "started_at": "2026-11-29T20:45:54Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
+      "title": "[DS2 SEAMLESS] | Adventuring with Shiva and Blue!",
+      "url": "https://www.twitch.tv/vvdragon_"
     },
     "886081934": {
       "display_name": "wiltedIrony",
