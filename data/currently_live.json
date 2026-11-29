@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T20:35:10Z",
+  "updated_at": "2026-11-29T20:45:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
       "title": "The dive into their twisted mind [New Emotes!]",
       "url": "https://www.twitch.tv/helpinghand97"
+    },
+    "77176298": {
+      "display_name": "ShivaRoseBloom",
+      "game_name": "DARK SOULS II: Scholar of the First Sin",
+      "login": "shivarosebloom",
+      "started_at": "2026-11-29T20:44:38Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shivarosebloom-{width}x{height}.jpg",
+      "title": "🌹[Dark Souls 2] Yes I ate moldy cheese and yes I am making it blue and VV's problem",
+      "url": "https://www.twitch.tv/shivarosebloom"
     },
     "886081934": {
       "display_name": "wiltedIrony",
