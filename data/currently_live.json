@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T04:35:10Z",
+  "updated_at": "2026-11-30T05:05:10Z",
   "poll_seconds": 300,
-  "live": {
-    "761873718": {
-      "display_name": "cylinks_owo",
-      "game_name": "Total War: Rome II",
-      "login": "cylinks_owo",
-      "started_at": "2026-11-30T01:50:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cylinks_owo-{width}x{height}.jpg",
-      "title": "Rome wasnt built in a day....IT WAS BUILT BY A FEMBOY!!!",
-      "url": "https://www.twitch.tv/cylinks_owo"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
