@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T01:10:09Z",
+  "updated_at": "2026-11-30T01:35:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "The queen's domain is literally just a godaddy url | Maybe I'm not as stupid | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "63513141": {
-      "display_name": "Helpinghand97",
-      "game_name": "Persona 5 Royal",
-      "login": "helpinghand97",
-      "started_at": "2026-11-29T20:30:20Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
-      "title": "The dive into their twisted mind [New Emotes!]",
-      "url": "https://www.twitch.tv/helpinghand97"
     },
     "239191238": {
       "display_name": "RedBladeCrimson",
