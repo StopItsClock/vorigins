@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T03:05:09Z",
+  "updated_at": "2026-11-30T03:10:10Z",
   "poll_seconds": 300,
   "live": {
-    "58276005": {
-      "display_name": "Banana_Ramajama",
-      "game_name": "Queen's Domain",
-      "login": "banana_ramajama",
-      "started_at": "2026-11-29T19:57:37Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "The queen's domain is literally just a godaddy url | Maybe I'm not as stupid | !discord !horror !lurk !clip",
-      "url": "https://www.twitch.tv/banana_ramajama"
-    },
     "239191238": {
       "display_name": "RedBladeCrimson",
       "game_name": "FINAL FANTASY XIV ONLINE",
