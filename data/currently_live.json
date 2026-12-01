@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T14:00:10Z",
+  "updated_at": "2026-12-01T14:20:10Z",
   "poll_seconds": 300,
-  "live": {
-    "160748634": {
-      "display_name": "celiere",
-      "game_name": "Minecraft",
-      "login": "celiere",
-      "started_at": "2026-12-01T05:10:28Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
-      "title": "【VORIGINS】♡ What are you willing to give up? ♡ !socials !tip #vorigins",
-      "url": "https://www.twitch.tv/celiere"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
