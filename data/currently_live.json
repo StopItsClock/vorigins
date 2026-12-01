@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T02:00:10Z",
+  "updated_at": "2026-12-01T02:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -21,6 +21,15 @@
       "title": "꒰ VOrigins Crownfall 👑 ꒱ I'm just here so I don't get fined. | !vgen SALE ENDS TOMORROW",
       "url": "https://www.twitch.tv/doeremi_"
     },
+    "73150212": {
+      "display_name": "XionFox",
+      "game_name": "Minecraft",
+      "login": "xionfox",
+      "started_at": "2026-12-01T02:01:38Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
+      "title": "[CROWNFALL]  Final Week. Welcome back Let's brew some potions! #VoriginsS4",
+      "url": "https://www.twitch.tv/xionfox"
+    },
     "495919620": {
       "display_name": "66GrimDemise66",
       "game_name": "Minecraft",
@@ -29,15 +38,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
       "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 14 //Winnifred Sterling// WE BACK",
       "url": "https://www.twitch.tv/66grimdemise66"
-    },
-    "714177656": {
-      "display_name": "FreyjaRabbit",
-      "game_name": "just volleyball",
-      "login": "freyjarabbit",
-      "started_at": "2026-12-01T01:00:55Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_freyjarabbit-{width}x{height}.jpg",
-      "title": "FLEXING MY JOCK ENERGY WITH VOLLEYBALL | !kofi !prismaria !vgen",
-      "url": "https://www.twitch.tv/freyjarabbit"
     },
     "938069605": {
       "display_name": "CedarVT",
