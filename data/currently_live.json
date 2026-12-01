@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T02:35:10Z",
+  "updated_at": "2026-12-01T02:45:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[CROWNFALL]  Final Week. Welcome back Let's brew some potions! #VoriginsS4",
       "url": "https://www.twitch.tv/xionfox"
+    },
+    "110867034": {
+      "display_name": "VVDragon_",
+      "game_name": "Minecraft",
+      "login": "vvdragon_",
+      "started_at": "2026-12-01T02:42:49Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
+      "title": "[VORIGINS S4] | The Collective [SPOILERS!!] | Back in Action!!",
+      "url": "https://www.twitch.tv/vvdragon_"
     },
     "495919620": {
       "display_name": "66GrimDemise66",
