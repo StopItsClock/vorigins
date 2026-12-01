@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T04:40:10Z",
+  "updated_at": "2026-12-01T05:15:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -47,6 +47,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raiinelive-{width}x{height}.jpg",
       "title": "[VOrigins MCRP] I'm sick but we must find our friends!| !badge !crownfall",
       "url": "https://www.twitch.tv/raiinelive"
+    },
+    "160748634": {
+      "display_name": "celiere",
+      "game_name": "Minecraft",
+      "login": "celiere",
+      "started_at": "2026-12-01T05:10:28Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
+      "title": "【VORIGINS】♡ What are you willing to give up? ♡ !socials !tip #vorigins",
+      "url": "https://www.twitch.tv/celiere"
     },
     "495919620": {
       "display_name": "66GrimDemise66",
