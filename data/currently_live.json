@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T08:45:10Z",
+  "updated_at": "2026-12-01T08:50:10Z",
   "poll_seconds": 300,
   "live": {
-    "110867034": {
-      "display_name": "VVDragon_",
-      "game_name": "Minecraft",
-      "login": "vvdragon_",
-      "started_at": "2026-12-01T02:42:49Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
-      "title": "[VORIGINS S4] | The Collective [SPOILERS!!] | Back in Action!!",
-      "url": "https://www.twitch.tv/vvdragon_"
-    },
     "160748634": {
       "display_name": "celiere",
       "game_name": "Minecraft",
