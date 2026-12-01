@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01T03:35:10Z",
+  "updated_at": "2026-12-01T03:40:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "The final week is here, but we see a future | Sir Giuseppe Crabapple of Kiyomori | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "59922801": {
-      "display_name": "doeremi_",
-      "game_name": "Minecraft",
-      "login": "doeremi_",
-      "started_at": "2026-11-30T20:15:17Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
-      "title": "꒰ VOrigins Crownfall 👑 ꒱ I'm just here so I don't get fined. | !vgen SALE ENDS TOMORROW",
-      "url": "https://www.twitch.tv/doeremi_"
     },
     "73150212": {
       "display_name": "XionFox",
@@ -47,6 +38,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
       "title": "[VORIGINS S4] | The Collective [SPOILERS!!] | Back in Action!!",
       "url": "https://www.twitch.tv/vvdragon_"
+    },
+    "139155084": {
+      "display_name": "RaiineLive",
+      "game_name": "Minecraft",
+      "login": "raiinelive",
+      "started_at": "2026-12-01T03:36:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raiinelive-{width}x{height}.jpg",
+      "title": "[VOrigins MCRP] I'm sick but we must find our friends!| !badge !crownfall",
+      "url": "https://www.twitch.tv/raiinelive"
     },
     "495919620": {
       "display_name": "66GrimDemise66",
