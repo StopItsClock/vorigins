@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T03:10:10Z",
+  "updated_at": "2026-12-02T03:15:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -47,6 +47,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
       "title": "【VORIGINS】♡ WIne...Tasting? ♡ !socials !tip #vorigins",
       "url": "https://www.twitch.tv/celiere"
+    },
+    "231199835": {
+      "display_name": "LostOni_",
+      "game_name": "Minecraft",
+      "login": "lostoni_",
+      "started_at": "2026-12-02T03:10:35Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lostoni_-{width}x{height}.jpg",
+      "title": "V-Origins Crownfall #9 (*Murder Mystery)  | !discord | Minecraft",
+      "url": "https://www.twitch.tv/lostoni_"
     },
     "452819536": {
       "display_name": "AlfNAlf",
