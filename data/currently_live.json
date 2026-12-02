@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T01:40:09Z",
+  "updated_at": "2026-12-02T01:45:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -12,6 +12,15 @@
       "title": "When the realm looks bleak, Ria brings back the light | Sir Giuseppe Crabapple of Kiyomori | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
     },
+    "68909866": {
+      "display_name": "PuckThePixieVT",
+      "game_name": "Minecraft",
+      "login": "puckthepixievt",
+      "started_at": "2026-12-02T01:39:46Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
+      "title": "[18+] [MCRP] Power outage can't keep me down! Let's lore!",
+      "url": "https://www.twitch.tv/puckthepixievt"
+    },
     "73150212": {
       "display_name": "XionFox",
       "game_name": "Minecraft",
@@ -20,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[CROWNFALL]  The Flame who was Protected by the Sword of Kiyomori #VoriginsS4",
       "url": "https://www.twitch.tv/xionfox"
+    },
+    "110867034": {
+      "display_name": "VVDragon_",
+      "game_name": "Minecraft",
+      "login": "vvdragon_",
+      "started_at": "2026-12-02T01:42:45Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
+      "title": "[VORIGINS S4] | The Collective [SPOILERS!!] | We Failed Last Time... Or Did We?",
+      "url": "https://www.twitch.tv/vvdragon_"
     },
     "487437198": {
       "display_name": "ShizukaCh",
@@ -47,6 +65,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_freyjarabbit-{width}x{height}.jpg",
       "title": "V✧ORIGINS S4 FINAL WEEK! building, wine tasting, and murder, oh my! !vorigins | !kofi !prismaria !vgen",
       "url": "https://www.twitch.tv/freyjarabbit"
+    },
+    "983832675": {
+      "display_name": "Meoweomell_Marsyus_Seliem",
+      "game_name": "Minecraft",
+      "login": "meoweomell_marsyus_seliem",
+      "started_at": "2026-12-02T01:41:47Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meoweomell_marsyus_seliem-{width}x{height}.jpg",
+      "title": "CROWNFALL | VORIGINS S4 [day 18] | Alexander Da Maris",
+      "url": "https://www.twitch.tv/meoweomell_marsyus_seliem"
     },
     "1350182752": {
       "display_name": "Caramoreli",
