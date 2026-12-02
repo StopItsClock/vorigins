@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T20:30:10Z",
+  "updated_at": "2026-12-02T20:50:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Preparing for their future | Sir Giuseppe Crabapple of Kiyomori | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "228334289": {
+      "display_name": "Rams404Vt",
+      "game_name": "Fortnite",
+      "login": "rams404vt",
+      "started_at": "2026-12-02T20:48:24Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
+      "title": "✨[18+ Eng/Esp] ✨I NEED THIS DAMN TOKEN✨ !socials !lurk  @rams404vt ✨",
+      "url": "https://www.twitch.tv/rams404vt"
     },
     "835371235": {
       "display_name": "MizuRelictus",
