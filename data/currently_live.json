@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T04:00:10Z",
+  "updated_at": "2026-12-02T04:20:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -137,15 +137,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meoweomell_marsyus_seliem-{width}x{height}.jpg",
       "title": "CROWNFALL | VORIGINS S4 [day 18] | Alexander Da Maris",
       "url": "https://www.twitch.tv/meoweomell_marsyus_seliem"
-    },
-    "1003296268": {
-      "display_name": "Elio_Zinn",
-      "game_name": "Minecraft",
-      "login": "elio_zinn",
-      "started_at": "2026-12-02T02:10:44Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elio_zinn-{width}x{height}.jpg",
-      "title": "Wine Tasting in the House on the Hill | V✧ORIGINS SEASON 4: CROWNFALL",
-      "url": "https://www.twitch.tv/elio_zinn"
     },
     "1350182752": {
       "display_name": "Caramoreli",
