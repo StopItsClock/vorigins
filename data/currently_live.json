@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T09:25:10Z",
+  "updated_at": "2026-12-02T09:35:10Z",
   "poll_seconds": 300,
-  "live": {
-    "452819536": {
-      "display_name": "AlfNAlf",
-      "game_name": "Minecraft",
-      "login": "alfnalf",
-      "started_at": "2026-12-02T03:05:13Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alfnalf-{width}x{height}.jpg",
-      "title": "(EN) V-ORIGINS DAY ??? (Prison)| !lurk",
-      "url": "https://www.twitch.tv/alfnalf"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
