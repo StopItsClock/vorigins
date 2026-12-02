@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T07:15:09Z",
+  "updated_at": "2026-12-02T07:20:10Z",
   "poll_seconds": 300,
   "live": {
-    "110867034": {
-      "display_name": "VVDragon_",
-      "game_name": "Minecraft",
-      "login": "vvdragon_",
-      "started_at": "2026-12-02T03:33:30Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
-      "title": "[VORIGINS S4] | The Collective [SPOILERS!!] | We Failed Last Time... Or Did We?",
-      "url": "https://www.twitch.tv/vvdragon_"
-    },
     "160748634": {
       "display_name": "celiere",
       "game_name": "Minecraft",
@@ -29,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alfnalf-{width}x{height}.jpg",
       "title": "(EN) V-ORIGINS DAY ??? (Prison)| !lurk",
       "url": "https://www.twitch.tv/alfnalf"
-    },
-    "487437198": {
-      "display_name": "ShizukaCh",
-      "game_name": "Minecraft",
-      "login": "shizukach",
-      "started_at": "2026-12-02T01:39:24Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shizukach-{width}x{height}.jpg",
-      "title": "🤍🎑【 V-ORIGINS DAY ? 】She must keep all the flames in the world ablaze. ⋆.˚☁️⋆ ✦ !socials ✦ !starbyte ✦ !vorigins",
-      "url": "https://www.twitch.tv/shizukach"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
