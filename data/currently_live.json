@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T07:20:10Z",
+  "updated_at": "2026-12-02T07:40:09Z",
   "poll_seconds": 300,
   "live": {
-    "160748634": {
-      "display_name": "celiere",
-      "game_name": "Minecraft",
-      "login": "celiere",
-      "started_at": "2026-12-02T02:48:00Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
-      "title": "【VORIGINS】♡ WIne...Tasting? ♡ !socials !tip #vorigins",
-      "url": "https://www.twitch.tv/celiere"
-    },
     "452819536": {
       "display_name": "AlfNAlf",
       "game_name": "Minecraft",
