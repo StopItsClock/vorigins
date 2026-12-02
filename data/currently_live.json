@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T02:05:09Z",
+  "updated_at": "2026-12-02T02:15:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -57,6 +57,15 @@
       "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 15 //Winnifred Sterling// Sterlings Oath",
       "url": "https://www.twitch.tv/66grimdemise66"
     },
+    "555456488": {
+      "display_name": "vapVeran",
+      "game_name": "Minecraft",
+      "login": "vapveran",
+      "started_at": "2026-12-02T02:10:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vapveran-{width}x{height}.jpg",
+      "title": "[ V*Origins: Crownfall ]「 Volos, He Who Steals Wishes 」 !vorigins !character",
+      "url": "https://www.twitch.tv/vapveran"
+    },
     "714177656": {
       "display_name": "FreyjaRabbit",
       "game_name": "Minecraft",
@@ -83,6 +92,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_meoweomell_marsyus_seliem-{width}x{height}.jpg",
       "title": "CROWNFALL | VORIGINS S4 [day 18] | Alexander Da Maris",
       "url": "https://www.twitch.tv/meoweomell_marsyus_seliem"
+    },
+    "1003296268": {
+      "display_name": "Elio_Zinn",
+      "game_name": "Minecraft",
+      "login": "elio_zinn",
+      "started_at": "2026-12-02T02:10:44Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elio_zinn-{width}x{height}.jpg",
+      "title": "Wine Tasting on the House on the Hill | V✧ORIGINS SEASON 4: CROWNFALL",
+      "url": "https://www.twitch.tv/elio_zinn"
     },
     "1350182752": {
       "display_name": "Caramoreli",
