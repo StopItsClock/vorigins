@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T23:30:10Z",
+  "updated_at": "2026-12-02T23:55:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] Do you want to be my nemesis??",
       "url": "https://www.twitch.tv/puckthepixievt"
-    },
-    "228334289": {
-      "display_name": "Rams404Vt",
-      "game_name": "MECCHA CHAMELEON",
-      "login": "rams404vt",
-      "started_at": "2026-12-02T20:48:24Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
-      "title": "✨[18+ Eng/Esp] ✨I gotta be the best artist✨ !socials !lurk  @rams404vt ✨",
-      "url": "https://www.twitch.tv/rams404vt"
     }
   },
   "login_updates": {}
