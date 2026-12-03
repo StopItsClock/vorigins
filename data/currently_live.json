@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T13:00:10Z",
+  "updated_at": "2026-12-03T13:30:10Z",
   "poll_seconds": 300,
-  "live": {
-    "443242156": {
-      "display_name": "YeonoVt",
-      "game_name": "Minecraft",
-      "login": "yeonovt",
-      "started_at": "2026-12-03T08:17:06Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yeonovt-{width}x{height}.jpg",
-      "title": "໒VOrigins১ The Dwarf Has Been Found! | Chillin and Buildin ⋆˚࿔  !vorigins !lurk !unlurk",
-      "url": "https://www.twitch.tv/yeonovt"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
