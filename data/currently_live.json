@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T09:25:10Z",
+  "updated_at": "2026-12-03T09:40:10Z",
   "poll_seconds": 300,
   "live": {
     "139155084": {
@@ -29,15 +29,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yeonovt-{width}x{height}.jpg",
       "title": "໒VOrigins১ The Dwarf Has Been Found! | Chillin and Buildin ⋆˚࿔  !vorigins !lurk !unlurk",
       "url": "https://www.twitch.tv/yeonovt"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "Minecraft",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-03T02:00:08Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "【VOrigins S4: Crownfall】What Do You Fight For? {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
     }
   },
   "login_updates": {}
