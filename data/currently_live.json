@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T07:00:10Z",
+  "updated_at": "2026-12-03T07:15:10Z",
   "poll_seconds": 300,
   "live": {
     "77176298": {
@@ -65,15 +65,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
       "title": "【VOrigins S4: Crownfall】What Do You Fight For? {18+} // !discord !socials //",
       "url": "https://www.twitch.tv/alectoeumenid"
-    },
-    "938069605": {
-      "display_name": "CedarVT",
-      "game_name": "Minecraft",
-      "login": "cedarvt",
-      "started_at": "2026-12-03T02:48:19Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "[CROWNFALL] The darkest hour is nearing...  ~🍂 !discord !merch",
-      "url": "https://www.twitch.tv/cedarvt"
     },
     "1380109945": {
       "display_name": "NovaAustralis",
