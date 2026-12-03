@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T13:30:10Z",
+  "updated_at": "2026-12-03T15:45:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "835371235": {
+      "display_name": "MizuRelictus",
+      "game_name": "Minecraft",
+      "login": "mizurelictus",
+      "started_at": "2026-12-03T15:44:14Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
+      "title": "[Vault Hunters] Trying to find a place to call our own~",
+      "url": "https://www.twitch.tv/mizurelictus"
+    }
+  },
   "login_updates": {}
 }
