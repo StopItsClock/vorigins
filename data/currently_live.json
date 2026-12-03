@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T03:15:09Z",
+  "updated_at": "2026-12-03T03:20:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -38,6 +38,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shizukach-{width}x{height}.jpg",
       "title": "🤍🎑【 V-ORIGINS DAY ? 】What is she trying to seize with her coldly shining left hand? ⋆.˚☁️⋆ ✦ !socials ✦ !starbyte ✦ !vorigins",
       "url": "https://www.twitch.tv/shizukach"
+    },
+    "714177656": {
+      "display_name": "FreyjaRabbit",
+      "game_name": "Minecraft",
+      "login": "freyjarabbit",
+      "started_at": "2026-12-03T03:18:01Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_freyjarabbit-{width}x{height}.jpg",
+      "title": "V✧ORIGINS S4 FINAL WEEK! confronting those who've hurt us !vorigins | !kofi !prismaria !vgen",
+      "url": "https://www.twitch.tv/freyjarabbit"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
