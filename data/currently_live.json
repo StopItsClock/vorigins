@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T22:00:09Z",
+  "updated_at": "2026-12-04T22:05:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ 🏹 VTuber Hunger Games꒱ GOING FOR GOLD 🏆 !district10 -> @doeremi_ @paultjievt @theendeavorz @hayami_m2 D🔟 | Hosted by @starhabit !!",
       "url": "https://www.twitch.tv/doeremi_"
+    },
+    "73150212": {
+      "display_name": "XionFox",
+      "game_name": "Minecraft",
+      "login": "xionfox",
+      "started_at": "2026-12-04T22:02:19Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
+      "title": "[CROWNFALL] Season Finale. We'll set them free and create a future where Sep can smile and be Happy #VoriginsS4",
+      "url": "https://www.twitch.tv/xionfox"
     },
     "495919620": {
       "display_name": "66GrimDemise66",
