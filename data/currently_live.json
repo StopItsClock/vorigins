@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T04:55:10Z",
+  "updated_at": "2026-12-04T05:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -65,6 +65,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raiinelive-{width}x{height}.jpg",
       "title": "[VOrigins MCRP] Will war tear us apart?| !badge !crownfall",
       "url": "https://www.twitch.tv/raiinelive"
+    },
+    "160748634": {
+      "display_name": "celiere",
+      "game_name": "Minecraft",
+      "login": "celiere",
+      "started_at": "2026-12-04T05:03:17Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
+      "title": "【VORIGINS】♡ A loud boom from the crownlands... ♡ !socials !tip #vorigins",
+      "url": "https://www.twitch.tv/celiere"
     },
     "228334289": {
       "display_name": "Rams404Vt",
