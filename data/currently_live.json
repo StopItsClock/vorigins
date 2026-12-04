@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T02:00:09Z",
+  "updated_at": "2026-12-04T02:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -27,7 +27,7 @@
       "login": "xionfox",
       "started_at": "2026-12-04T01:57:14Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "[CROWNFALL]  The Flame who was Protected by the Sword of Kiyomori #VoriginsS4",
+      "title": "[CROWNFALL]  War, Girl talk, and the flames that will cleanse the land #VoriginsS4",
       "url": "https://www.twitch.tv/xionfox"
     },
     "119893530": {
@@ -65,6 +65,24 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lostoni_-{width}x{height}.jpg",
       "title": "V-Origins Crownfall #10   | !discord | Minecraft",
       "url": "https://www.twitch.tv/lostoni_"
+    },
+    "452819536": {
+      "display_name": "AlfNAlf",
+      "game_name": "Minecraft",
+      "login": "alfnalf",
+      "started_at": "2026-12-04T02:03:25Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alfnalf-{width}x{height}.jpg",
+      "title": "(EN) V-ORIGINS DAY ??? (Warmth)| !lurk",
+      "url": "https://www.twitch.tv/alfnalf"
+    },
+    "487437198": {
+      "display_name": "ShizukaCh",
+      "game_name": "Minecraft",
+      "login": "shizukach",
+      "started_at": "2026-12-04T02:01:09Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shizukach-{width}x{height}.jpg",
+      "title": "🤍🎑【 V-ORIGINS DAY ? 】Is there meaning to be found in a pristine world? ⋆.˚☁️⋆ ✦ !socials ✦ !starbyte ✦ !vorigins",
+      "url": "https://www.twitch.tv/shizukach"
     },
     "612172705": {
       "display_name": "A__NUBIS",
