@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T04:15:09Z",
+  "updated_at": "2026-12-04T04:35:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -110,6 +110,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shizukach-{width}x{height}.jpg",
       "title": "🤍🎑【 V-ORIGINS DAY ? 】Is there meaning to be found in a pristine world? ⋆.˚☁️⋆ ✦ !socials ✦ !starbyte ✦ !vorigins",
       "url": "https://www.twitch.tv/shizukach"
+    },
+    "495919620": {
+      "display_name": "66GrimDemise66",
+      "game_name": "Minecraft",
+      "login": "66grimdemise66",
+      "started_at": "2026-12-04T04:33:36Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
+      "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 16 //Winnifred Sterling// Nearing the end",
+      "url": "https://www.twitch.tv/66grimdemise66"
     },
     "612172705": {
       "display_name": "A__NUBIS",
