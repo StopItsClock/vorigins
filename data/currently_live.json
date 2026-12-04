@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T12:35:09Z",
+  "updated_at": "2026-12-04T19:45:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "59922801": {
+      "display_name": "doeremi_",
+      "game_name": "Minecraft",
+      "login": "doeremi_",
+      "started_at": "2026-12-04T19:41:53Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
+      "title": "꒰ 🏹 VTuber Hunger Games꒱ GOING FOR GOLD 🏆 !district10 -> @doeremi_ @paultjievt @theendeavorz @hayami_m2 D🔟 | Hosted by @starhabit !!",
+      "url": "https://www.twitch.tv/doeremi_"
+    }
+  },
   "login_updates": {}
 }
