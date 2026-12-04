@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T05:15:10Z",
+  "updated_at": "2026-12-04T05:25:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -146,15 +146,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
       "title": "【VOrigins S4: Crownfall】Can War Truly Lead To Peace? {18+} // !discord !socials //",
       "url": "https://www.twitch.tv/alectoeumenid"
-    },
-    "835371235": {
-      "display_name": "MizuRelictus",
-      "game_name": "Minecraft",
-      "login": "mizurelictus",
-      "started_at": "2026-12-03T15:44:14Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[Vault Hunters] Trying to find a place to call our own~",
-      "url": "https://www.twitch.tv/mizurelictus"
     },
     "938069605": {
       "display_name": "CedarVT",
