@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T00:15:10Z",
+  "updated_at": "2026-12-04T00:40:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Time moves fast.. but I'm holding onto our future | S̶i̶r̶ Rōnin Giuseppe Crabapple of Aurelia | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "59922801": {
+      "display_name": "doeremi_",
+      "game_name": "Minecraft",
+      "login": "doeremi_",
+      "started_at": "2026-12-04T00:37:40Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
+      "title": "꒰ RP | VOrigins Crownfall 👑 ꒱ LAST 24 HOURS OF MOTHER ELF | Elizabeth Erdo 🍃 Matriarch of the Elves | !vgen SALE ENDS TOMORROW",
+      "url": "https://www.twitch.tv/doeremi_"
     },
     "612172705": {
       "display_name": "A__NUBIS",
