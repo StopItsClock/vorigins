@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T00:05:10Z",
+  "updated_at": "2026-12-04T00:15:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Time moves fast.. but I'm holding onto our future | S̶i̶r̶ Rōnin Giuseppe Crabapple of Aurelia | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "612172705": {
+      "display_name": "A__NUBIS",
+      "game_name": "Deadlock",
+      "login": "a__nubis",
+      "started_at": "2026-12-04T00:12:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
+      "title": "THIS CITY IS EVIL AS HELL MANNN",
+      "url": "https://www.twitch.tv/a__nubis"
     },
     "835371235": {
       "display_name": "MizuRelictus",
