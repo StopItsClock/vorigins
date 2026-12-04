@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T05:55:10Z",
+  "updated_at": "2026-12-04T06:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -110,15 +110,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_freyjarabbit-{width}x{height}.jpg",
       "title": "V✧ORIGINS S4 FINAL DAY PART 1! we have to steal the regalia! !vorigins | !kofi !prismaria !vgen",
       "url": "https://www.twitch.tv/freyjarabbit"
-    },
-    "761873718": {
-      "display_name": "cylinks_owo",
-      "game_name": "Minecraft",
-      "login": "cylinks_owo",
-      "started_at": "2026-12-04T02:07:32Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cylinks_owo-{width}x{height}.jpg",
-      "title": "The war starts!!",
-      "url": "https://www.twitch.tv/cylinks_owo"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
