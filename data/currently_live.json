@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T05:25:09Z",
+  "updated_at": "2026-12-04T05:45:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -110,15 +110,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
       "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 16 //Winnifred Sterling// Nearing the end",
       "url": "https://www.twitch.tv/66grimdemise66"
-    },
-    "612172705": {
-      "display_name": "A__NUBIS",
-      "game_name": "Deadlock",
-      "login": "a__nubis",
-      "started_at": "2026-12-04T00:12:33Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
-      "title": "THIS CITY IS EVIL AS HELL MANNN",
-      "url": "https://www.twitch.tv/a__nubis"
     },
     "714177656": {
       "display_name": "FreyjaRabbit",
