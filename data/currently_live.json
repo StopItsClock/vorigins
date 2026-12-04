@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T21:15:10Z",
+  "updated_at": "2026-12-04T21:20:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ 🏹 VTuber Hunger Games꒱ GOING FOR GOLD 🏆 !district10 -> @doeremi_ @paultjievt @theendeavorz @hayami_m2 D🔟 | Hosted by @starhabit !!",
       "url": "https://www.twitch.tv/doeremi_"
+    },
+    "495919620": {
+      "display_name": "66GrimDemise66",
+      "game_name": "Minecraft",
+      "login": "66grimdemise66",
+      "started_at": "2026-12-04T21:17:59Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
+      "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 16 //Winnifred Sterling// Nearing the end",
+      "url": "https://www.twitch.tv/66grimdemise66"
     }
   },
   "login_updates": {}
