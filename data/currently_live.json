@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T02:50:10Z",
+  "updated_at": "2026-12-04T03:25:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -101,6 +101,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
       "title": "THIS CITY IS EVIL AS HELL MANNN",
       "url": "https://www.twitch.tv/a__nubis"
+    },
+    "714177656": {
+      "display_name": "FreyjaRabbit",
+      "game_name": "Minecraft",
+      "login": "freyjarabbit",
+      "started_at": "2026-12-04T03:24:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_freyjarabbit-{width}x{height}.jpg",
+      "title": "V✧ORIGINS S4 FINAL DAY PART 1! we have to steal the regalia! !vorigins | !kofi !prismaria !vgen",
+      "url": "https://www.twitch.tv/freyjarabbit"
     },
     "761873718": {
       "display_name": "cylinks_owo",
