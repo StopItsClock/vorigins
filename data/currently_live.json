@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T23:25:10Z",
+  "updated_at": "2026-12-04T23:35:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -38,6 +38,24 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
       "title": "꒰ 🐾 VOrigins: Crownfall꒱ Judgement Day | Finale | Minecraft RP🧊 !rp !map !socials 🍧 @frostedplague7",
       "url": "https://www.twitch.tv/frostedplague7"
+    },
+    "495919620": {
+      "display_name": "66GrimDemise66",
+      "game_name": "Minecraft",
+      "login": "66grimdemise66",
+      "started_at": "2026-12-04T23:34:38Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
+      "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 17 //Winnifred Sterling// The Final day",
+      "url": "https://www.twitch.tv/66grimdemise66"
+    },
+    "819211356": {
+      "display_name": "AlectoEumenid",
+      "game_name": "Minecraft",
+      "login": "alectoeumenid",
+      "started_at": "2026-12-04T23:31:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
+      "title": "【VOrigins S4: Crownfall】The Throne Must Be Destroyed At All Costs {18+} // !discord !socials //",
+      "url": "https://www.twitch.tv/alectoeumenid"
     },
     "938069605": {
       "display_name": "CedarVT",
