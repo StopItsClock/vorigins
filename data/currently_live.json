@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T00:55:09Z",
+  "updated_at": "2026-12-04T01:05:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -38,6 +38,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
       "title": "THIS CITY IS EVIL AS HELL MANNN",
       "url": "https://www.twitch.tv/a__nubis"
+    },
+    "819211356": {
+      "display_name": "AlectoEumenid",
+      "game_name": "Minecraft",
+      "login": "alectoeumenid",
+      "started_at": "2026-12-04T01:00:07Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
+      "title": "【VOrigins S4: Crownfall】Can War Truly Lead To Peace? {18+} // !discord !socials //",
+      "url": "https://www.twitch.tv/alectoeumenid"
     },
     "835371235": {
       "display_name": "MizuRelictus",
