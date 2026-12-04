@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T09:40:10Z",
+  "updated_at": "2026-12-04T10:00:10Z",
   "poll_seconds": 300,
   "live": {
     "77176298": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shivarosebloom-{width}x{height}.jpg",
       "title": "🌹[Minecraft] #VOriginsS4 The day before the end....Please protect them Mother Moon.",
       "url": "https://www.twitch.tv/shivarosebloom"
-    },
-    "139155084": {
-      "display_name": "RaiineLive",
-      "game_name": "Minecraft",
-      "login": "raiinelive",
-      "started_at": "2026-12-04T04:12:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raiinelive-{width}x{height}.jpg",
-      "title": "[VOrigins MCRP] Will war tear us apart?| !badge !crownfall",
-      "url": "https://www.twitch.tv/raiinelive"
     },
     "160748634": {
       "display_name": "celiere",
