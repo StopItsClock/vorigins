@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T08:10:10Z",
+  "updated_at": "2026-12-04T08:20:09Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -38,15 +38,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
       "title": "【VORIGINS】♡ A loud boom from the crownlands... ♡ !socials !tip #vorigins",
       "url": "https://www.twitch.tv/celiere"
-    },
-    "495919620": {
-      "display_name": "66GrimDemise66",
-      "game_name": "Minecraft",
-      "login": "66grimdemise66",
-      "started_at": "2026-12-04T04:33:36Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
-      "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 16 //Winnifred Sterling// Nearing the end",
-      "url": "https://www.twitch.tv/66grimdemise66"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
