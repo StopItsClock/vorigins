@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T05:45:10Z",
+  "updated_at": "2026-12-04T05:55:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -74,15 +74,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
       "title": "【VORIGINS】♡ A loud boom from the crownlands... ♡ !socials !tip #vorigins",
       "url": "https://www.twitch.tv/celiere"
-    },
-    "243161944": {
-      "display_name": "DracolicheRen",
-      "game_name": "Minecraft",
-      "login": "dracolicheren",
-      "started_at": "2026-12-04T03:33:27Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
-      "title": "Building our next fnaf build!  | !Discord !lurk | 🐉🧟",
-      "url": "https://www.twitch.tv/dracolicheren"
     },
     "452819536": {
       "display_name": "AlfNAlf",
