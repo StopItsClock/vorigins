@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T01:55:10Z",
+  "updated_at": "2026-12-05T02:10:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -84,6 +84,15 @@
       "title": "[VOrigins S4 Grand Finale] We must stand strong! | !crownfall",
       "url": "https://www.twitch.tv/raiinelive"
     },
+    "160748634": {
+      "display_name": "celiere",
+      "game_name": "Minecraft",
+      "login": "celiere",
+      "started_at": "2026-12-05T02:05:52Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
+      "title": "【VORIGINS】♡ The Final Battle... let's save everyone yeah? ♡ !socials !tip #vorigins",
+      "url": "https://www.twitch.tv/celiere"
+    },
     "209565401": {
       "display_name": "AidenChiiVT",
       "game_name": "Minecraft",
@@ -146,6 +155,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
       "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 17 //Winnifred Sterling// The Final day",
       "url": "https://www.twitch.tv/66grimdemise66"
+    },
+    "555456488": {
+      "display_name": "vapVeran",
+      "game_name": "Minecraft",
+      "login": "vapveran",
+      "started_at": "2026-12-05T02:06:34Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vapveran-{width}x{height}.jpg",
+      "title": "[ V*Origins: Crownfall ]「 Volos, He Who Steals Wishes 」 !vorigins !character",
+      "url": "https://www.twitch.tv/vapveran"
     },
     "714177656": {
       "display_name": "FreyjaRabbit",
