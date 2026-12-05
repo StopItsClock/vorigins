@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T06:00:09Z",
+  "updated_at": "2026-12-05T06:10:10Z",
   "poll_seconds": 300,
   "live": {
     "77176298": {
@@ -47,24 +47,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alfnalf-{width}x{height}.jpg",
       "title": "(EN) V-ORIGINS FINALE | !lurk",
       "url": "https://www.twitch.tv/alfnalf"
-    },
-    "487437198": {
-      "display_name": "ShizukaCh",
-      "game_name": "Minecraft",
-      "login": "shizukach",
-      "started_at": "2026-12-05T00:00:35Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shizukach-{width}x{height}.jpg",
-      "title": "🤍🎑【 V-ORIGINS FINAL DAY 】an eternity that, hopefully, will not last ⋆.˚☁️⋆ ✦ !socials ✦ !starbyte ✦ !vorigins",
-      "url": "https://www.twitch.tv/shizukach"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "Minecraft",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-04T23:31:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "【VOrigins S4: Crownfall】The Throne Must Be Destroyed At All Costs {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
     },
     "1380109945": {
       "display_name": "NovaAustralis",
