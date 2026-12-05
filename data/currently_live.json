@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T00:50:10Z",
+  "updated_at": "2026-12-05T01:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -119,6 +119,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
       "title": "{VOrigins Crownfall SMP} SPOILERS/ Day 17 //Winnifred Sterling// The Final day",
       "url": "https://www.twitch.tv/66grimdemise66"
+    },
+    "714177656": {
+      "display_name": "FreyjaRabbit",
+      "game_name": "Minecraft",
+      "login": "freyjarabbit",
+      "started_at": "2026-12-05T00:56:13Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_freyjarabbit-{width}x{height}.jpg",
+      "title": "V✧ORIGINS S4 FINAL DAY PART 2! LIVE, DAHLIA, LIVE !vorigins | !kofi !prismaria !vgen",
+      "url": "https://www.twitch.tv/freyjarabbit"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
