@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T07:00:10Z",
+  "updated_at": "2026-12-05T07:25:10Z",
   "poll_seconds": 300,
   "live": {
-    "139155084": {
-      "display_name": "RaiineLive",
-      "game_name": "Minecraft",
-      "login": "raiinelive",
-      "started_at": "2026-12-05T01:30:52Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raiinelive-{width}x{height}.jpg",
-      "title": "[VOrigins S4 Grand Finale] We must stand strong! | !crownfall",
-      "url": "https://www.twitch.tv/raiinelive"
-    },
     "160748634": {
       "display_name": "celiere",
       "game_name": "Minecraft",
