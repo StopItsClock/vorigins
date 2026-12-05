@@ -1,26 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T05:40:09Z",
+  "updated_at": "2026-12-05T05:50:10Z",
   "poll_seconds": 300,
   "live": {
-    "58276005": {
-      "display_name": "Banana_Ramajama",
-      "game_name": "Minecraft",
-      "login": "banana_ramajama",
-      "started_at": "2026-12-04T20:02:06Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "Objective: Survive | Protect Ria, secure our future. | S̶i̶r̶ Rōnin Giuseppe Crabapple of Aurelia | !discord !horror !lurk !clip",
-      "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "73150212": {
-      "display_name": "XionFox",
-      "game_name": "Minecraft",
-      "login": "xionfox",
-      "started_at": "2026-12-04T22:02:19Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "[CROWNFALL] Season Finale. We'll set them free and create a future where Sep can smile and be Happy #VoriginsS4",
-      "url": "https://www.twitch.tv/xionfox"
-    },
     "77176298": {
       "display_name": "ShivaRoseBloom",
       "game_name": "Minecraft",
