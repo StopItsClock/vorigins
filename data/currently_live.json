@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T04:55:09Z",
+  "updated_at": "2026-12-05T05:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ RP | 👑 VOrigins: Crownfall ꒱ THE FINALE IS HERE. LET'S GO UP IN FLAMES 🔥🍃 Elizabeth Erdo 🎨🌸 | !vorigins",
       "url": "https://www.twitch.tv/doeremi_"
-    },
-    "63513141": {
-      "display_name": "Helpinghand97",
-      "game_name": "Minecraft",
-      "login": "helpinghand97",
-      "started_at": "2026-12-05T00:31:06Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
-      "title": "[VOrigins] The Last Day of Flo and the Crownfall",
-      "url": "https://www.twitch.tv/helpinghand97"
     },
     "73150212": {
       "display_name": "XionFox",
