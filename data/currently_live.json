@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T01:25:10Z",
+  "updated_at": "2026-12-05T01:35:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -65,6 +65,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
       "title": "꒰ 🐾 VOrigins: Crownfall꒱ Judgement Day | Finale | Minecraft RP🧊 !rp !map !socials 🍧 @frostedplague7",
       "url": "https://www.twitch.tv/frostedplague7"
+    },
+    "139155084": {
+      "display_name": "RaiineLive",
+      "game_name": "Minecraft",
+      "login": "raiinelive",
+      "started_at": "2026-12-05T01:30:52Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raiinelive-{width}x{height}.jpg",
+      "title": "[VOrigins S4 Grand Finale] We must stand strong! | !crownfall",
+      "url": "https://www.twitch.tv/raiinelive"
     },
     "209565401": {
       "display_name": "AidenChiiVT",
