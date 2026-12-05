@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T19:00:10Z",
+  "updated_at": "2026-12-05T19:30:10Z",
   "poll_seconds": 300,
-  "live": {
-    "228334289": {
-      "display_name": "Rams404Vt",
-      "game_name": "Fortnite",
-      "login": "rams404vt",
-      "started_at": "2026-12-05T15:24:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
-      "title": "✨[18+ Eng/Esp] ✨IT'S EVENT TIME✨ !socials !lurk  @rams404vt ✨",
-      "url": "https://www.twitch.tv/rams404vt"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
