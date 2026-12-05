@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T02:10:10Z",
+  "updated_at": "2026-12-05T02:45:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -48,11 +48,20 @@
       "title": "[CROWNFALL] Season Finale. We'll set them free and create a future where Sep can smile and be Happy #VoriginsS4",
       "url": "https://www.twitch.tv/xionfox"
     },
+    "77176298": {
+      "display_name": "ShivaRoseBloom",
+      "game_name": "Minecraft",
+      "login": "shivarosebloom",
+      "started_at": "2026-12-05T02:43:21Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shivarosebloom-{width}x{height}.jpg",
+      "title": "🌹[Minecraft] #VOriginsS4 and in their final moments.... [SEASON FINALE]",
+      "url": "https://www.twitch.tv/shivarosebloom"
+    },
     "110867034": {
       "display_name": "VVDragon_",
       "game_name": "Minecraft",
       "login": "vvdragon_",
-      "started_at": "2026-12-05T01:16:48Z",
+      "started_at": "2026-12-05T02:44:02Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
       "title": "[VORIGINS S4] | The Collective [SPOILERS!!] | FINALE TIME!!",
       "url": "https://www.twitch.tv/vvdragon_"
