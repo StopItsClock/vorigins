@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T03:50:10Z",
+  "updated_at": "2026-12-05T04:15:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -95,11 +95,11 @@
     },
     "209565401": {
       "display_name": "AidenChiiVT",
-      "game_name": "Minecraft",
+      "game_name": "Deadlock",
       "login": "aidenchiivt",
       "started_at": "2026-12-05T00:07:50Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aidenchiivt-{width}x{height}.jpg",
-      "title": "🦝| Vorigins: Crownfall | ITS DA FINAL DAY| !Discord | !Socials |🦝👟👑",
+      "title": "🦝| Deadlock | season smeason It's street brawl time| !Discord | !Socials |🦝👟👑",
       "url": "https://www.twitch.tv/aidenchiivt"
     },
     "452819536": {
