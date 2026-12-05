@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T21:05:09Z",
+  "updated_at": "2026-12-05T21:20:10Z",
   "poll_seconds": 300,
   "live": {
     "63513141": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
       "title": "[Persona 5R] Shibuya's Gangster",
       "url": "https://www.twitch.tv/helpinghand97"
-    },
-    "239191238": {
-      "display_name": "RedBladeCrimson",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "login": "redbladecrimson",
-      "started_at": "2026-12-05T19:32:37Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
-      "title": "[Road To 400!] FF14 heavensward! Henchmen dragon yaps about dark knigthing all day!",
-      "url": "https://www.twitch.tv/redbladecrimson"
     }
   },
   "login_updates": {}
