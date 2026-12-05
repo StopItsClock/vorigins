@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T01:35:09Z",
+  "updated_at": "2026-12-05T01:55:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -65,6 +65,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
       "title": "꒰ 🐾 VOrigins: Crownfall꒱ Judgement Day | Finale | Minecraft RP🧊 !rp !map !socials 🍧 @frostedplague7",
       "url": "https://www.twitch.tv/frostedplague7"
+    },
+    "120519348": {
+      "display_name": "reitvt",
+      "game_name": "Minecraft",
+      "login": "reitvt",
+      "started_at": "2026-12-05T01:54:00Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_reitvt-{width}x{height}.jpg",
+      "title": "Canon to the left of them, canon to the right of them...|| V Origins Season 4 - Minecraft",
+      "url": "https://www.twitch.tv/reitvt"
     },
     "139155084": {
       "display_name": "RaiineLive",
