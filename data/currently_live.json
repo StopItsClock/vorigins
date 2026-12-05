@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T07:25:10Z",
+  "updated_at": "2026-12-05T07:30:09Z",
   "poll_seconds": 300,
-  "live": {
-    "160748634": {
-      "display_name": "celiere",
-      "game_name": "Minecraft",
-      "login": "celiere",
-      "started_at": "2026-12-05T02:05:52Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
-      "title": "【VORIGINS】♡ The Final Battle... let's save everyone yeah? ♡ !socials !tip #vorigins",
-      "url": "https://www.twitch.tv/celiere"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
