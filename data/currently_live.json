@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T05:10:09Z",
+  "updated_at": "2026-12-05T05:15:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -38,15 +38,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vvdragon_-{width}x{height}.jpg",
       "title": "[VORIGINS S4] | The Collective [SPOILERS!!] | FINALE TIME!!",
       "url": "https://www.twitch.tv/vvdragon_"
-    },
-    "119893530": {
-      "display_name": "FrostedPlague7",
-      "game_name": "Minecraft",
-      "login": "frostedplague7",
-      "started_at": "2026-12-04T23:10:28Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
-      "title": "꒰ 🐾 VOrigins: Crownfall꒱ Judgement Day | Finale | Minecraft RP🧊 !rp !map !socials 🍧 @frostedplague7",
-      "url": "https://www.twitch.tv/frostedplague7"
     },
     "120519348": {
       "display_name": "reitvt",
