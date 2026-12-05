@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T03:10:10Z",
+  "updated_at": "2026-12-05T03:30:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -102,15 +102,6 @@
       "title": "🦝| Vorigins: Crownfall | ITS DA FINAL DAY| !Discord | !Socials |🦝👟👑",
       "url": "https://www.twitch.tv/aidenchiivt"
     },
-    "228334289": {
-      "display_name": "Rams404Vt",
-      "game_name": "Minecraft",
-      "login": "rams404vt",
-      "started_at": "2026-12-05T00:30:57Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
-      "title": "✨[18+ Eng/Esp] ✨It's time for the grand finale...Violet Pov✨ !socials !lurk  @rams404vt ✨",
-      "url": "https://www.twitch.tv/rams404vt"
-    },
     "231199835": {
       "display_name": "LostOni_",
       "game_name": "Minecraft",
@@ -119,15 +110,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lostoni_-{width}x{height}.jpg",
       "title": "V-Origins Crownfall #11  (FINAL EVENT) | !discord | Minecraft",
       "url": "https://www.twitch.tv/lostoni_"
-    },
-    "239191238": {
-      "display_name": "RedBladeCrimson",
-      "game_name": "Minecraft",
-      "login": "redbladecrimson",
-      "started_at": "2026-12-05T00:30:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
-      "title": "[Road To 400!] Final v-origns day! A war is brewing and Dallius will be there! Ending it with a bang!",
-      "url": "https://www.twitch.tv/redbladecrimson"
     },
     "452819536": {
       "display_name": "AlfNAlf",
