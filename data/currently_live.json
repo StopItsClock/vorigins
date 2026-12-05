@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T05:05:10Z",
+  "updated_at": "2026-12-05T05:10:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Objective: Survive | Protect Ria, secure our future. | S̶i̶r̶ Rōnin Giuseppe Crabapple of Aurelia | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "59922801": {
-      "display_name": "doeremi_",
-      "game_name": "Minecraft",
-      "login": "doeremi_",
-      "started_at": "2026-12-04T19:41:53Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
-      "title": "꒰ RP | 👑 VOrigins: Crownfall ꒱ THE FINALE IS HERE. LET'S GO UP IN FLAMES 🔥🍃 Elizabeth Erdo 🎨🌸 | !vorigins",
-      "url": "https://www.twitch.tv/doeremi_"
     },
     "73150212": {
       "display_name": "XionFox",
@@ -119,15 +110,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
       "title": "【VOrigins S4: Crownfall】The Throne Must Be Destroyed At All Costs {18+} // !discord !socials //",
       "url": "https://www.twitch.tv/alectoeumenid"
-    },
-    "938069605": {
-      "display_name": "CedarVT",
-      "game_name": "Minecraft",
-      "login": "cedarvt",
-      "started_at": "2026-12-04T23:24:14Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "[CROWNFALL] The darkest hour is nearing...  ~🍂 !discord !merch",
-      "url": "https://www.twitch.tv/cedarvt"
     },
     "983832675": {
       "display_name": "Meoweomell_Marsyus_Seliem",
