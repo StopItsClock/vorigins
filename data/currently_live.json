@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T03:10:09Z",
+  "updated_at": "2026-12-06T03:40:10Z",
   "poll_seconds": 300,
-  "live": {
-    "228334289": {
-      "display_name": "Rams404Vt",
-      "game_name": "Subnautica 2",
-      "login": "rams404vt",
-      "started_at": "2026-12-05T22:56:47Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
-      "title": "✨[18+ Eng/Esp] ✨The fish better run away - subnautica 2 with new friends✨ !socials !lurk  @rams404vt ✨",
-      "url": "https://www.twitch.tv/rams404vt"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
