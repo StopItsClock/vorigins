@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T19:35:09Z",
+  "updated_at": "2026-12-06T19:45:10Z",
   "poll_seconds": 300,
-  "live": {
-    "1166441997": {
-      "display_name": "VexaraTV",
-      "game_name": "Warframe",
-      "login": "vexaratv",
-      "started_at": "2026-12-06T18:17:09Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
-      "title": "[Plat Giveaway] I'M BACK!!! Let's talk Tau┊Warframe ┊ !discord !throne !ign !tawawa",
-      "url": "https://www.twitch.tv/vexaratv"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
