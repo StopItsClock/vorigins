@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T20:30:10Z",
+  "updated_at": "2026-12-07T22:45:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "7 Days to Die",
+      "login": "banana_ramajama",
+      "started_at": "2026-12-07T22:40:08Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "In a good mood, so let's hit a zombie in the face. | With Mod and Friend @tiny_purple_bear | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    }
+  },
   "login_updates": {}
 }
