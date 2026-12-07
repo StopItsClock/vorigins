@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T02:00:10Z",
+  "updated_at": "2026-12-07T02:05:10Z",
   "poll_seconds": 300,
   "live": {
     "239191238": {
@@ -12,6 +12,15 @@
       "title": "[Road To 400!] Heavensward MSQ! Thinking about bunny women surrounding me!!",
       "url": "https://www.twitch.tv/redbladecrimson"
     },
+    "487437198": {
+      "display_name": "ShizukaCh",
+      "game_name": "Minecraft",
+      "login": "shizukach",
+      "started_at": "2026-12-07T02:00:56Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shizukach-{width}x{height}.jpg",
+      "title": "🤍🎑【 V-ORIGINS AFTER-STORY 】so long and farewell to a glass heart ⋆.˚☁️⋆ ✦ !socials ✦ !starbyte ✦ !vorigins",
+      "url": "https://www.twitch.tv/shizukach"
+    },
     "495919620": {
       "display_name": "66GrimDemise66",
       "game_name": "Minecraft",
@@ -20,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_66grimdemise66-{width}x{height}.jpg",
       "title": "{VOrigins Crownfall SMP} / Epilogue //Winnifred Sterling//",
       "url": "https://www.twitch.tv/66grimdemise66"
+    },
+    "714177656": {
+      "display_name": "FreyjaRabbit",
+      "game_name": "Minecraft",
+      "login": "freyjarabbit",
+      "started_at": "2026-12-07T02:03:13Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_freyjarabbit-{width}x{height}.jpg",
+      "title": "V✧ORIGINS S4 EPILOGUE!!! let's hang out and chat! !vorigins | !kofi !prismaria !vgen",
+      "url": "https://www.twitch.tv/freyjarabbit"
     },
     "761873718": {
       "display_name": "cylinks_owo",
