@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T02:30:09Z",
+  "updated_at": "2026-12-07T02:55:09Z",
   "poll_seconds": 300,
   "live": {
-    "239191238": {
-      "display_name": "RedBladeCrimson",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "login": "redbladecrimson",
-      "started_at": "2026-12-07T00:31:48Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
-      "title": "[Road To 400!] Heavensward MSQ! Thinking about bunny women surrounding me!!",
-      "url": "https://www.twitch.tv/redbladecrimson"
-    },
     "487437198": {
       "display_name": "ShizukaCh",
       "game_name": "Minecraft",
