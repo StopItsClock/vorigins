@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T05:50:10Z",
+  "updated_at": "2026-12-08T06:00:10Z",
   "poll_seconds": 300,
-  "live": {
-    "938069605": {
-      "display_name": "CedarVT",
-      "game_name": "Valheim",
-      "login": "cedarvt",
-      "started_at": "2026-12-08T02:01:09Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "Back to fighting gods n stuff!  ~🍂 !discord !merch",
-      "url": "https://www.twitch.tv/cedarvt"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
