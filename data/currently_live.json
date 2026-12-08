@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T02:35:10Z",
+  "updated_at": "2026-12-08T03:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
       "title": "Back to fighting gods n stuff!  ~🍂 !discord !merch",
       "url": "https://www.twitch.tv/cedarvt"
+    },
+    "1380109945": {
+      "display_name": "NovaAustralis",
+      "game_name": "Dressmaker (2026)",
+      "login": "novaaustralis",
+      "started_at": "2026-12-08T02:55:04Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_novaaustralis-{width}x{height}.jpg",
+      "title": "Cozy Gaming and Yaps! [Dressmaker] !discord !socials !pet",
+      "url": "https://www.twitch.tv/novaaustralis"
     }
   },
   "login_updates": {}
