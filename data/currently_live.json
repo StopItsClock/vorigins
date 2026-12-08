@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T01:45:09Z",
+  "updated_at": "2026-12-08T02:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "In a good mood, so let's hit a zombie in the face. | With Mod and Friend @tiny_purple_bear | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "938069605": {
+      "display_name": "CedarVT",
+      "game_name": "Valheim",
+      "login": "cedarvt",
+      "started_at": "2026-12-08T02:01:09Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
+      "title": "Back to fighting gods n stuff!  ~🍂 !discord !merch",
+      "url": "https://www.twitch.tv/cedarvt"
     }
   },
   "login_updates": {}
