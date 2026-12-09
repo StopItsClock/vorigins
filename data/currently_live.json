@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T19:20:10Z",
+  "updated_at": "2026-12-09T19:55:09Z",
   "poll_seconds": 300,
-  "live": {
-    "886081934": {
-      "display_name": "wiltedIrony",
-      "game_name": "Drunken Goddess Reflux",
-      "login": "wiltedirony",
-      "started_at": "2026-12-09T17:43:11Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wiltedirony-{width}x{height}.jpg",
-      "title": "SPIT THE DRINKS INTO MY MOUTH PLEASE | !discord !d20 !clip [ENG/ARA]",
-      "url": "https://www.twitch.tv/wiltedirony"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
