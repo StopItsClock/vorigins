@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T02:45:10Z",
+  "updated_at": "2026-12-09T03:05:10Z",
   "poll_seconds": 300,
   "live": {
-    "58276005": {
-      "display_name": "Banana_Ramajama",
-      "game_name": "Queen's Domain",
-      "login": "banana_ramajama",
-      "started_at": "2026-12-08T20:02:10Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "Have a good outlook to work on redeems currently | VConnect setup | !discord !horror !lurk !clip",
-      "url": "https://www.twitch.tv/banana_ramajama"
-    },
     "1350182752": {
       "display_name": "Caramoreli",
       "game_name": "Minecraft",
