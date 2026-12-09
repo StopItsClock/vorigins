@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T02:30:09Z",
+  "updated_at": "2026-12-09T02:45:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Have a good outlook to work on redeems currently | VConnect setup | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "228334289": {
-      "display_name": "Rams404Vt",
-      "game_name": "Cellar Keeper",
-      "login": "rams404vt",
-      "started_at": "2026-12-09T00:20:18Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
-      "title": "✨[18+ Eng/Esp] ✨Can I do 2 streams test?✨ !socials !lurk  @rams404vt ✨",
-      "url": "https://www.twitch.tv/rams404vt"
     },
     "1350182752": {
       "display_name": "Caramoreli",
