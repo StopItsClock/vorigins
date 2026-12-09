@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T23:05:09Z",
+  "updated_at": "2026-12-09T23:15:10Z",
   "poll_seconds": 300,
   "live": {
     "1166441997": {
@@ -9,7 +9,7 @@
       "login": "vexaratv",
       "started_at": "2026-12-09T22:57:58Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
-      "title": "[no spoilers]  TAU IS HERE TAU IS HERE!┊Warframe ┊ !discord !throne !ign !tawawa",
+      "title": "[no spoilers]  TAU MISSIONS SUNDAY, RELIC GRINDING┊Warframe ┊ !discord !throne !ign !tawawa",
       "url": "https://www.twitch.tv/vexaratv"
     }
   },
