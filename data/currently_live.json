@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T00:25:10Z",
+  "updated_at": "2026-12-09T00:30:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
       "title": "✨[18+ Eng/Esp] ✨Can I do 2 streams test?✨ !socials !lurk  @rams404vt ✨",
       "url": "https://www.twitch.tv/rams404vt"
+    },
+    "1350182752": {
+      "display_name": "Caramoreli",
+      "game_name": "Minecraft",
+      "login": "caramoreli",
+      "started_at": "2026-12-09T00:26:17Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_caramoreli-{width}x{height}.jpg",
+      "title": "Larping | Komfi Konbini",
+      "url": "https://www.twitch.tv/caramoreli"
     }
   },
   "login_updates": {}
