@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T05:05:10Z",
+  "updated_at": "2026-12-09T05:20:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "612172705": {
+      "display_name": "A__NUBIS",
+      "game_name": "Deadlock",
+      "login": "a__nubis",
+      "started_at": "2026-12-09T05:15:14Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
+      "title": "They Beating Me With Hammers",
+      "url": "https://www.twitch.tv/a__nubis"
+    }
+  },
   "login_updates": {}
 }
