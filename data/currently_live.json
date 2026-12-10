@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T22:50:10Z",
+  "updated_at": "2026-12-10T23:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Messing around until VOrigins Cribs | Checking out a modpack | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "1166441997": {
+      "display_name": "VexaraTV",
+      "game_name": "Just Chatting",
+      "login": "vexaratv",
+      "started_at": "2026-12-10T22:57:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
+      "title": "18+ WE SCARY OUT HERE!!!┊Scary Game 2┊ !discord !throne",
+      "url": "https://www.twitch.tv/vexaratv"
     }
   },
   "login_updates": {}
