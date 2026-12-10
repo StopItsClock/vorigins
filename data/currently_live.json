@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T05:20:10Z",
+  "updated_at": "2026-12-10T05:30:10Z",
   "poll_seconds": 300,
   "live": {
     "160748634": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
       "title": "【VORIGINS】♡ LAST MIN BUILD UPDATES! Before the MTV Cribs show tomorrow! ♡ !socials !tip #vorigins",
       "url": "https://www.twitch.tv/celiere"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "Devil May Cry 5",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-10T02:02:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "Let's Make These Devils Cry For Us! {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
     }
   },
   "login_updates": {}
