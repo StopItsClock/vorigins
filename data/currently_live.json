@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T02:10:09Z",
+  "updated_at": "2026-12-10T02:30:09Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
@@ -32,7 +32,7 @@
     },
     "819211356": {
       "display_name": "AlectoEumenid",
-      "game_name": "Just Chatting",
+      "game_name": "Devil May Cry 5",
       "login": "alectoeumenid",
       "started_at": "2026-12-10T02:02:31Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
