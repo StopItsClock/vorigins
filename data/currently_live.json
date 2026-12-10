@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T02:05:09Z",
+  "updated_at": "2026-12-10T02:10:09Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
@@ -11,6 +11,24 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] Her breast milk is 80% alcohol and brother? Drinks are on the house",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "119893530": {
+      "display_name": "FrostedPlague7",
+      "game_name": "Golf With Your Friends",
+      "login": "frostedplague7",
+      "started_at": "2026-12-10T02:07:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
+      "title": "Golf Is PAIN 🧊 Friendmas! 🍧 !socials !collab @frostedplague7",
+      "url": "https://www.twitch.tv/frostedplague7"
+    },
+    "452819536": {
+      "display_name": "AlfNAlf",
+      "game_name": "Drunken Goddess Reflux",
+      "login": "alfnalf",
+      "started_at": "2026-12-10T02:05:54Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alfnalf-{width}x{height}.jpg",
+      "title": "(EN) Its' Crunk Time | !lurk",
+      "url": "https://www.twitch.tv/alfnalf"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
