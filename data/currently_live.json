@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T01:45:10Z",
+  "updated_at": "2026-12-10T02:05:09Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] Her breast milk is 80% alcohol and brother? Drinks are on the house",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "819211356": {
+      "display_name": "AlectoEumenid",
+      "game_name": "Just Chatting",
+      "login": "alectoeumenid",
+      "started_at": "2026-12-10T02:02:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
+      "title": "Let's Make These Devils Cry For Us! {18+} // !discord !socials //",
+      "url": "https://www.twitch.tv/alectoeumenid"
     }
   },
   "login_updates": {}
