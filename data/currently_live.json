@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T05:00:10Z",
+  "updated_at": "2026-12-11T05:10:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -32,11 +32,11 @@
     },
     "819211356": {
       "display_name": "AlectoEumenid",
-      "game_name": "The Game Awards",
+      "game_name": "You and Me and Her: A Love Story",
       "login": "alectoeumenid",
       "started_at": "2026-12-11T00:25:12Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "Watching The Game Awards w/ @lilithhua {18+} // !discord !socials //",
+      "title": "Our Lies Will Come Back To Haunt Us {18+} // !discord !socials //",
       "url": "https://www.twitch.tv/alectoeumenid"
     }
   },
