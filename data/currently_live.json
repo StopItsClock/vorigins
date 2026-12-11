@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T00:35:09Z",
+  "updated_at": "2026-12-11T00:50:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -41,7 +41,7 @@
     },
     "1166441997": {
       "display_name": "VexaraTV",
-      "game_name": "Games + Demos",
+      "game_name": "Animaly Bar: NO HUMANITY!",
       "login": "vexaratv",
       "started_at": "2026-12-10T22:57:31Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
