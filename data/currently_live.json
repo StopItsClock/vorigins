@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T00:20:10Z",
+  "updated_at": "2026-12-11T00:30:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -27,8 +27,17 @@
       "login": "puckthepixievt",
       "started_at": "2026-12-11T00:18:56Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+] [Co-Streaming] Let's watch the Game Awards!",
+      "title": "[18+] Let's watch the Game Awards!",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "819211356": {
+      "display_name": "AlectoEumenid",
+      "game_name": "The Game Awards",
+      "login": "alectoeumenid",
+      "started_at": "2026-12-11T00:25:12Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
+      "title": "Watching The Game Awards w/ @lilithhua {18+} // !discord !socials //",
+      "url": "https://www.twitch.tv/alectoeumenid"
     },
     "1166441997": {
       "display_name": "VexaraTV",
