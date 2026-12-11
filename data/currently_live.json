@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T07:05:10Z",
+  "updated_at": "2026-12-11T07:35:10Z",
   "poll_seconds": 300,
   "live": {
-    "160748634": {
-      "display_name": "celiere",
-      "game_name": "Minecraft",
-      "login": "celiere",
-      "started_at": "2026-12-11T02:10:10Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
-      "title": "【VORIGINS】♡ MTV CRIBS! Showing off all our builds for the SMP ♡ !socials !tip #vorigins",
-      "url": "https://www.twitch.tv/celiere"
-    },
     "819211356": {
       "display_name": "AlectoEumenid",
       "game_name": "You and Me and Her: A Love Story",
