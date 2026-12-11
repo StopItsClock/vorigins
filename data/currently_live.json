@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T23:55:10Z",
+  "updated_at": "2026-12-11T00:20:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,24 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Messing around until VOrigins Cribs | Checking out a modpack | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "63513141": {
+      "display_name": "Helpinghand97",
+      "game_name": "The Game Awards",
+      "login": "helpinghand97",
+      "started_at": "2026-12-11T00:16:50Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
+      "title": "Game Awards 2026 Co-Stream?! Crazy",
+      "url": "https://www.twitch.tv/helpinghand97"
+    },
+    "68909866": {
+      "display_name": "PuckThePixieVT",
+      "game_name": "Special Events",
+      "login": "puckthepixievt",
+      "started_at": "2026-12-11T00:18:56Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
+      "title": "[18+] [Co-Streaming] Let's watch the Game Awards!",
+      "url": "https://www.twitch.tv/puckthepixievt"
     },
     "1166441997": {
       "display_name": "VexaraTV",
