@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T06:40:10Z",
+  "updated_at": "2026-12-11T07:05:10Z",
   "poll_seconds": 300,
   "live": {
-    "58276005": {
-      "display_name": "Banana_Ramajama",
-      "game_name": "Minecraft",
-      "login": "banana_ramajama",
-      "started_at": "2026-12-10T21:37:53Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "Messing around until VOrigins Cribs | Checking out a modpack | !discord !horror !lurk !clip",
-      "url": "https://www.twitch.tv/banana_ramajama"
-    },
     "160748634": {
       "display_name": "celiere",
       "game_name": "Minecraft",
