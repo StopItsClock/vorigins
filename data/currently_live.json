@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T22:15:10Z",
+  "updated_at": "2026-12-11T22:40:10Z",
   "poll_seconds": 300,
   "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Path of Exile 2",
+      "login": "banana_ramajama",
+      "started_at": "2026-12-11T22:36:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "Deep Rock collab later, staying distracted in meantime | PoE2 release | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    },
     "73150212": {
       "display_name": "XionFox",
       "game_name": "Minecraft",
