@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T07:40:10Z",
+  "updated_at": "2026-12-12T14:05:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "835371235": {
+      "display_name": "MizuRelictus",
+      "game_name": "Special Events",
+      "login": "mizurelictus",
+      "started_at": "2026-12-12T14:03:11Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
+      "title": "[Karaoke] WE HIT $100 SO WE SING FOR MENTAL HEALTH WOO",
+      "url": "https://www.twitch.tv/mizurelictus"
+    }
+  },
   "login_updates": {}
 }
