@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:25:10Z",
+  "updated_at": "2026-12-12T03:30:10Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -29,15 +29,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] Deep Rock Galactic Mega Collab!",
       "url": "https://www.twitch.tv/puckthepixievt"
-    },
-    "239191238": {
-      "display_name": "RedBladeCrimson",
-      "game_name": "The Legend of Zelda: Ocarina of Time",
-      "login": "redbladecrimson",
-      "started_at": "2026-12-12T00:36:54Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
-      "title": "[Road To 400!] Henchmen explores the land of hyrule in ocarina of time remake!!",
-      "url": "https://www.twitch.tv/redbladecrimson"
     }
   },
   "login_updates": {}
