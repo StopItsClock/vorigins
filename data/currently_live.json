@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T23:45:10Z",
+  "updated_at": "2026-12-12T00:05:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Deep Rock collab later, staying distracted in meantime | PoE2 release | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "63513141": {
+      "display_name": "Helpinghand97",
+      "game_name": "Persona 5 Royal",
+      "login": "helpinghand97",
+      "started_at": "2026-12-12T00:00:59Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
+      "title": "[Persona 5R] THEY ONLY GAVE ME CRUMBS AT THE TGA",
+      "url": "https://www.twitch.tv/helpinghand97"
     },
     "73150212": {
       "display_name": "XionFox",
