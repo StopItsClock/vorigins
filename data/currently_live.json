@@ -1,25 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:45:10Z",
+  "updated_at": "2026-12-12T04:05:10Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
       "display_name": "doeremi_",
-      "game_name": "Deep Rock Galactic",
+      "game_name": "Just Chatting",
       "login": "doeremi_",
       "started_at": "2026-12-12T00:13:10Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ 18+ 🌸 ꒱ DOE IS BACK !! | MODDED DRG ⛏️ | Hosted by @puckthepixievt  | Multi-stream 💜",
       "url": "https://www.twitch.tv/doeremi_"
-    },
-    "68909866": {
-      "display_name": "PuckThePixieVT",
-      "game_name": "Deep Rock Galactic",
-      "login": "puckthepixievt",
-      "started_at": "2026-12-12T00:57:21Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+] Deep Rock Galactic Mega Collab!",
-      "url": "https://www.twitch.tv/puckthepixievt"
     }
   },
   "login_updates": {}
