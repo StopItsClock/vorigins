@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T02:05:10Z",
+  "updated_at": "2026-12-12T02:25:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -41,11 +41,11 @@
     },
     "239191238": {
       "display_name": "RedBladeCrimson",
-      "game_name": "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy",
+      "game_name": "The Legend of Zelda: Ocarina of Time",
       "login": "redbladecrimson",
       "started_at": "2026-12-12T00:36:54Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
-      "title": "[Road To 400!] Pikmin dandori is here! Taking care of the henchmins  and leading them to victory! Then maybe ocarina?",
+      "title": "[Road To 400!] Henchmen explores the land of hyrule in ocarina of time remake!!",
       "url": "https://www.twitch.tv/redbladecrimson"
     },
     "819211356": {
