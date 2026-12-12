@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T03:30:10Z",
+  "updated_at": "2026-12-12T03:45:10Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ 18+ 🌸 ꒱ DOE IS BACK !! | MODDED DRG ⛏️ | Hosted by @puckthepixievt  | Multi-stream 💜",
       "url": "https://www.twitch.tv/doeremi_"
-    },
-    "63513141": {
-      "display_name": "Helpinghand97",
-      "game_name": "Persona 5 Royal",
-      "login": "helpinghand97",
-      "started_at": "2026-12-12T00:00:59Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
-      "title": "[Persona 5R] THEY ONLY GAVE ME CRUMBS AT THE TGA",
-      "url": "https://www.twitch.tv/helpinghand97"
     },
     "68909866": {
       "display_name": "PuckThePixieVT",
