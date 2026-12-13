@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T01:35:09Z",
+  "updated_at": "2026-12-13T02:05:09Z",
   "poll_seconds": 300,
   "live": {
-    "68909866": {
-      "display_name": "PuckThePixieVT",
-      "game_name": "Co-working & Studying",
-      "login": "puckthepixievt",
-      "started_at": "2026-12-12T22:59:05Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+] Working on my D&D campaign! Come hang!",
-      "url": "https://www.twitch.tv/puckthepixievt"
-    },
     "119893530": {
       "display_name": "FrostedPlague7",
       "game_name": "League of Legends",
