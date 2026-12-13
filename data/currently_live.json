@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T08:50:10Z",
+  "updated_at": "2026-12-13T09:10:09Z",
   "poll_seconds": 300,
-  "live": {
-    "119893530": {
-      "display_name": "FrostedPlague7",
-      "game_name": "League of Legends",
-      "login": "frostedplague7",
-      "started_at": "2026-12-13T01:31:12Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
-      "title": "Doing My Thing On League!🍧 !socials !cover !yt 🧊 @frostedplague7",
-      "url": "https://www.twitch.tv/frostedplague7"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
