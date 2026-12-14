@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T00:20:10Z",
+  "updated_at": "2026-12-14T00:35:09Z",
   "poll_seconds": 300,
   "live": {
     "73150212": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
       "title": "✨[18+ Eng/Esp] ✨The leviathan better run✨ !socials !lurk  @rams404vt ✨",
       "url": "https://www.twitch.tv/rams404vt"
+    },
+    "239191238": {
+      "display_name": "RedBladeCrimson",
+      "game_name": "FINAL FANTASY XIV ONLINE",
+      "login": "redbladecrimson",
+      "started_at": "2026-12-14T00:30:23Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
+      "title": "[FF14 Heavensward MSQ] Henchmen is taking over heavensward, one quest at a time!",
+      "url": "https://www.twitch.tv/redbladecrimson"
     }
   },
   "login_updates": {}
