@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T14:20:10Z",
+  "updated_at": "2026-12-14T14:40:09Z",
   "poll_seconds": 300,
-  "live": {
-    "835371235": {
-      "display_name": "MizuRelictus",
-      "game_name": "Path of Exile 2",
-      "login": "mizurelictus",
-      "started_at": "2026-12-14T14:17:45Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[PoE2] Hopefully this'll finally be the game to de-throne Diablo in my heart..",
-      "url": "https://www.twitch.tv/mizurelictus"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
