@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T03:00:10Z",
+  "updated_at": "2026-12-14T03:10:10Z",
   "poll_seconds": 300,
   "live": {
-    "73150212": {
-      "display_name": "XionFox",
-      "game_name": "Minecraft",
-      "login": "xionfox",
-      "started_at": "2026-12-13T23:05:52Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "[Cobblemon] Cozy Pokemon time! Let's make this house a home!",
-      "url": "https://www.twitch.tv/xionfox"
-    },
     "228334289": {
       "display_name": "Rams404Vt",
       "game_name": "Cyberpunk 2077",
