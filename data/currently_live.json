@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T23:35:10Z",
+  "updated_at": "2026-12-14T23:50:10Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
@@ -12,13 +12,22 @@
       "title": "[18+] Doing Cute Femboy things UwU (killing god)",
       "url": "https://www.twitch.tv/puckthepixievt"
     },
+    "239191238": {
+      "display_name": "RedBladeCrimson",
+      "game_name": "Deep Rock Galactic",
+      "login": "redbladecrimson",
+      "started_at": "2026-12-14T23:48:40Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
+      "title": "[Deep rock Collab] Rocking and stoning with friends in season 7!!! @ladysevilla @lordladylex",
+      "url": "https://www.twitch.tv/redbladecrimson"
+    },
     "1166441997": {
       "display_name": "VexaraTV",
       "game_name": "Warframe",
       "login": "vexaratv",
       "started_at": "2026-12-14T22:59:50Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
-      "title": "18+ We're back to gamba ladies and gentlemen┊ Warframe┊ !discord !throne !ign !tawawa",
+      "title": "18+ TAU BOUNTIES W CHAT! We're back to gamba ladies and gentlemen┊ Warframe┊ !discord !throne !ign !tawawa",
       "url": "https://www.twitch.tv/vexaratv"
     }
   },
