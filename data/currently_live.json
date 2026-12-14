@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T05:15:10Z",
+  "updated_at": "2026-12-14T05:40:10Z",
   "poll_seconds": 300,
-  "live": {
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "ASMR",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-14T01:01:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "【3DIO】My Return To Doing ASMR~ {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
