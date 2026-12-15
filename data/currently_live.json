@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T02:00:10Z",
+  "updated_at": "2026-12-15T02:05:10Z",
   "poll_seconds": 300,
   "live": {
     "73150212": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[Cobblemon] Cozy Pokemon time! Let's go exploring and finding new friends",
       "url": "https://www.twitch.tv/xionfox"
-    },
-    "239191238": {
-      "display_name": "RedBladeCrimson",
-      "game_name": "Deep Rock Galactic",
-      "login": "redbladecrimson",
-      "started_at": "2026-12-14T23:48:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
-      "title": "[Deep rock Collab] Rocking and stoning with friends in season 7!!! @ladysevilla @lordladylex",
-      "url": "https://www.twitch.tv/redbladecrimson"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
