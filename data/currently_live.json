@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T04:35:09Z",
+  "updated_at": "2026-12-15T04:45:10Z",
   "poll_seconds": 300,
   "live": {
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "Devil May Cry 5",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-15T01:00:37Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "Who's This New Guy? {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
-    },
     "938069605": {
       "display_name": "CedarVT",
       "game_name": "Valheim",
