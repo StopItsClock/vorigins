@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T18:15:09Z",
+  "updated_at": "2026-12-15T20:05:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Path of Exile 2",
+      "login": "banana_ramajama",
+      "started_at": "2026-12-15T20:00:25Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "Weigh in today with opinions, do I stay a banana? | Jumping around games as a distraction | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    }
+  },
   "login_updates": {}
 }
