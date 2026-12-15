@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T00:40:10Z",
+  "updated_at": "2026-12-15T01:05:10Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
       "title": "[Deep rock Collab] Rocking and stoning with friends in season 7!!! @ladysevilla @lordladylex",
       "url": "https://www.twitch.tv/redbladecrimson"
+    },
+    "819211356": {
+      "display_name": "AlectoEumenid",
+      "game_name": "Devil May Cry 5",
+      "login": "alectoeumenid",
+      "started_at": "2026-12-15T01:00:37Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
+      "title": "Who's This New Guy? {18+} // !discord !socials //",
+      "url": "https://www.twitch.tv/alectoeumenid"
     },
     "1166441997": {
       "display_name": "VexaraTV",
