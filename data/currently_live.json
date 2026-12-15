@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T01:05:10Z",
+  "updated_at": "2026-12-15T01:10:09Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
@@ -38,15 +38,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
       "title": "Who's This New Guy? {18+} // !discord !socials //",
       "url": "https://www.twitch.tv/alectoeumenid"
-    },
-    "1166441997": {
-      "display_name": "VexaraTV",
-      "game_name": "Warframe",
-      "login": "vexaratv",
-      "started_at": "2026-12-14T22:59:50Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
-      "title": "18+ TAU BOUNTIES W CHAT! We're back to gamba ladies and gentlemen┊ Warframe┊ !discord !throne !ign !tawawa",
-      "url": "https://www.twitch.tv/vexaratv"
     }
   },
   "login_updates": {}
