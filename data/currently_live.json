@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T02:05:10Z",
+  "updated_at": "2026-12-15T02:35:09Z",
   "poll_seconds": 300,
   "live": {
     "73150212": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
       "title": "Who's This New Guy? {18+} // !discord !socials //",
       "url": "https://www.twitch.tv/alectoeumenid"
+    },
+    "938069605": {
+      "display_name": "CedarVT",
+      "game_name": "Valheim",
+      "login": "cedarvt",
+      "started_at": "2026-12-15T02:30:12Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
+      "title": "Back to fighting gods n stuff!  ~🍂 !discord !merch",
+      "url": "https://www.twitch.tv/cedarvt"
     }
   },
   "login_updates": {}
