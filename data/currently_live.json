@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T04:25:09Z",
+  "updated_at": "2026-12-16T04:45:10Z",
   "poll_seconds": 300,
-  "live": {
-    "119893530": {
-      "display_name": "FrostedPlague7",
-      "game_name": "Mario Kart 8 Deluxe",
-      "login": "frostedplague7",
-      "started_at": "2026-12-16T01:28:54Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
-      "title": "A Link To Last | MK8 |🍧 !socials !cover !yt 🧊 @frostedplague7",
-      "url": "https://www.twitch.tv/frostedplague7"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
