@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T22:55:10Z",
+  "updated_at": "2026-12-16T23:25:10Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -32,7 +32,7 @@
     },
     "612172705": {
       "display_name": "A__NUBIS",
-      "game_name": "Just Chatting",
+      "game_name": "Special Events",
       "login": "a__nubis",
       "started_at": "2026-12-16T22:53:16Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
