@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T02:05:10Z",
+  "updated_at": "2026-12-16T02:15:10Z",
   "poll_seconds": 300,
   "live": {
-    "58276005": {
-      "display_name": "Banana_Ramajama",
-      "game_name": "Witchfire",
-      "login": "banana_ramajama",
-      "started_at": "2026-12-15T20:00:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "Weigh in today with opinions, do I stay a banana? | Jumping around games as a distraction | !discord !horror !lurk !clip",
-      "url": "https://www.twitch.tv/banana_ramajama"
-    },
     "119893530": {
       "display_name": "FrostedPlague7",
       "game_name": "Mario Kart 8 Deluxe",
