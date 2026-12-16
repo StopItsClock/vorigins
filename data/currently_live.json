@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T19:35:10Z",
+  "updated_at": "2026-12-16T20:00:10Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ Cwismus SMP 🎄꒱ CHRISTMAS IS OVER?! Server Closing Day 🎁 | Multi-stream 💜",
       "url": "https://www.twitch.tv/doeremi_"
-    },
-    "886081934": {
-      "display_name": "wiltedIrony",
-      "game_name": "Minecraft",
-      "login": "wiltedirony",
-      "started_at": "2026-12-16T17:24:20Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wiltedirony-{width}x{height}.jpg",
-      "title": "where's everyone going? bingo? | !discord !d20 !clip [ENG/ARA]",
-      "url": "https://www.twitch.tv/wiltedirony"
     }
   },
   "login_updates": {}
