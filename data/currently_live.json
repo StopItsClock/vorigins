@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T00:45:10Z",
+  "updated_at": "2026-12-16T00:55:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] [Karaoke] It's just you, me, and the music babey!",
       "url": "https://www.twitch.tv/puckthepixievt"
-    },
-    "1166441997": {
-      "display_name": "VexaraTV",
-      "game_name": "Warframe",
-      "login": "vexaratv",
-      "started_at": "2026-12-15T22:56:53Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
-      "title": "18+ TAU BOUNTIES W CHAT! We're back to gamba ladies and gentlemen┊ Warframe┊ !discord !throne !ign !tawawa",
-      "url": "https://www.twitch.tv/vexaratv"
     }
   },
   "login_updates": {}
