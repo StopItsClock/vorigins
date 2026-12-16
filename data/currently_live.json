@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T19:00:10Z",
+  "updated_at": "2026-12-16T19:05:09Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ Cwismus SMP 🎄꒱ CHRISTMAS IS OVER?! Server Closing Day 🎁 | Multi-stream 💜",
       "url": "https://www.twitch.tv/doeremi_"
-    },
-    "835371235": {
-      "display_name": "MizuRelictus",
-      "game_name": "Monster Hunter Wilds",
-      "login": "mizurelictus",
-      "started_at": "2026-12-16T14:59:59Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[MH:WI] The boys are back in towwwwwnnn~",
-      "url": "https://www.twitch.tv/mizurelictus"
     },
     "886081934": {
       "display_name": "wiltedIrony",
