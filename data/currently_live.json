@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T20:30:10Z",
+  "updated_at": "2026-12-16T20:45:10Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ Cwismus SMP 🎄꒱ CHRISTMAS IS OVER?! Server Closing Day 🎁 | Multi-stream 💜",
       "url": "https://www.twitch.tv/doeremi_"
+    },
+    "73150212": {
+      "display_name": "XionFox",
+      "game_name": "Minecraft",
+      "login": "xionfox",
+      "started_at": "2026-12-16T20:42:13Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
+      "title": "[Cobblemon] Cozy Pokemon time! Making a simple villiager area",
+      "url": "https://www.twitch.tv/xionfox"
     }
   },
   "login_updates": {}
