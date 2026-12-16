@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T22:45:10Z",
+  "updated_at": "2026-12-16T22:55:10Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vapveran-{width}x{height}.jpg",
       "title": "[ SEA OF SORROW ] FIRST WE SILK, THEN WE... SAIL?!",
       "url": "https://www.twitch.tv/vapveran"
+    },
+    "612172705": {
+      "display_name": "A__NUBIS",
+      "game_name": "Just Chatting",
+      "login": "a__nubis",
+      "started_at": "2026-12-16T22:53:16Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
+      "title": "BIRTHDAY VTUBER DEBUT",
+      "url": "https://www.twitch.tv/a__nubis"
     }
   },
   "login_updates": {}
