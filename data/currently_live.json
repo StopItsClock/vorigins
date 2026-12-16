@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T02:50:10Z",
+  "updated_at": "2026-12-16T03:15:10Z",
   "poll_seconds": 300,
   "live": {
     "119893530": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
       "title": "A Link To Last | MK8 |🍧 !socials !cover !yt 🧊 @frostedplague7",
       "url": "https://www.twitch.tv/frostedplague7"
+    },
+    "452819536": {
+      "display_name": "AlfNAlf",
+      "game_name": "Hollow Knight",
+      "login": "alfnalf",
+      "started_at": "2026-12-16T03:10:35Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alfnalf-{width}x{height}.jpg",
+      "title": "(EN) I'm so lost... | !lurk",
+      "url": "https://www.twitch.tv/alfnalf"
     }
   },
   "login_updates": {}
