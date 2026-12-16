@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T00:55:10Z",
+  "updated_at": "2026-12-16T01:10:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Weigh in today with opinions, do I stay a banana? | Jumping around games as a distraction | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "68909866": {
-      "display_name": "PuckThePixieVT",
-      "game_name": "Music",
-      "login": "puckthepixievt",
-      "started_at": "2026-12-15T22:59:18Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+] [Karaoke] It's just you, me, and the music babey!",
-      "url": "https://www.twitch.tv/puckthepixievt"
     }
   },
   "login_updates": {}
