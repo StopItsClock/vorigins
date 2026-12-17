@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T04:55:10Z",
+  "updated_at": "2026-12-17T05:30:10Z",
   "poll_seconds": 300,
   "live": {
     "219160446": {
@@ -32,7 +32,7 @@
     },
     "819211356": {
       "display_name": "AlectoEumenid",
-      "game_name": "Just Chatting",
+      "game_name": "You and Me and Her: A Love Story",
       "login": "alectoeumenid",
       "started_at": "2026-12-17T01:00:23Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
