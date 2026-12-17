@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T09:00:10Z",
+  "updated_at": "2026-12-17T09:25:10Z",
   "poll_seconds": 300,
   "live": {
     "160748634": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
       "title": "【ART】♡ Gift for the Robot Birthday Puppy! ♡ !socials !tip",
       "url": "https://www.twitch.tv/celiere"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "You and Me and Her: A Love Story",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-17T01:00:23Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "Locking In To Get Our Desired Ending {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
     }
   },
   "login_updates": {}
