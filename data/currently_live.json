@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T23:55:10Z",
+  "updated_at": "2026-12-17T00:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "The mind is loud, I'm trying to be louder | Jumping around games as a distraction | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "59922801": {
-      "display_name": "doeremi_",
-      "game_name": "Minecraft",
-      "login": "doeremi_",
-      "started_at": "2026-12-16T18:59:27Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
-      "title": "꒰ Cwismus SMP 🎄꒱ CHRISTMAS IS OVER?! Server Closing Day 🎁 | Multi-stream 💜",
-      "url": "https://www.twitch.tv/doeremi_"
     },
     "555456488": {
       "display_name": "vapVeran",
