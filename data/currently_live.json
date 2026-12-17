@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T00:10:10Z",
+  "updated_at": "2026-12-17T00:25:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "The mind is loud, I'm trying to be louder | Jumping around games as a distraction | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "555456488": {
-      "display_name": "vapVeran",
-      "game_name": "Hollow Knight: Silksong",
-      "login": "vapveran",
-      "started_at": "2026-12-16T21:37:59Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vapveran-{width}x{height}.jpg",
-      "title": "[ SEA OF SORROW ] FIRST WE SILK, THEN WE... SAIL?!",
-      "url": "https://www.twitch.tv/vapveran"
     },
     "612172705": {
       "display_name": "A__NUBIS",
