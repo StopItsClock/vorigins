@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T03:20:10Z",
+  "updated_at": "2026-12-17T03:35:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] People wanted me to do co working because I'm bad at Deadlock",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "243161944": {
+      "display_name": "DracolicheRen",
+      "game_name": "Minecraft",
+      "login": "dracolicheren",
+      "started_at": "2026-12-17T03:34:25Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
+      "title": "Locking in| !Discord !lurk | 🐉🧟",
+      "url": "https://www.twitch.tv/dracolicheren"
     },
     "612172705": {
       "display_name": "A__NUBIS",
