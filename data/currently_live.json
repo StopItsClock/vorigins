@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T04:20:09Z",
+  "updated_at": "2026-12-17T04:45:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] allergies wegh... modded abiotic streaaam",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "219160446": {
+      "display_name": "midasredding",
+      "game_name": "Just Chatting",
+      "login": "midasredding",
+      "started_at": "2026-12-17T04:42:00Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_midasredding-{width}x{height}.jpg",
+      "title": "Late Night Work",
+      "url": "https://www.twitch.tv/midasredding"
     },
     "243161944": {
       "display_name": "DracolicheRen",
