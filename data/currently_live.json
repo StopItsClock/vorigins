@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T10:00:09Z",
+  "updated_at": "2026-12-17T10:20:09Z",
   "poll_seconds": 300,
-  "live": {
-    "160748634": {
-      "display_name": "celiere",
-      "game_name": "Art",
-      "login": "celiere",
-      "started_at": "2026-12-17T05:51:51Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
-      "title": "【ART】♡ Gift for the Robot Birthday Puppy! ♡ !socials !tip",
-      "url": "https://www.twitch.tv/celiere"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
