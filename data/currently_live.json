@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T15:50:09Z",
+  "updated_at": "2026-12-17T16:20:09Z",
   "poll_seconds": 300,
   "live": {
     "835371235": {
       "display_name": "MizuRelictus",
-      "game_name": "King's Haven",
+      "game_name": "Minecraft",
       "login": "mizurelictus",
-      "started_at": "2026-12-17T14:00:45Z",
+      "started_at": "2026-12-17T16:16:25Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[King's Haven] I, as you monarch, demand you to take care of yourself my precious subject~",
+      "title": "[Vault Hunters] Let's push those levels!!!",
       "url": "https://www.twitch.tv/mizurelictus"
     }
   },
