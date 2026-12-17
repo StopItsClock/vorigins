@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T04:45:10Z",
+  "updated_at": "2026-12-17T04:50:09Z",
   "poll_seconds": 300,
   "live": {
-    "58276005": {
-      "display_name": "Banana_Ramajama",
-      "game_name": "Witchfire",
-      "login": "banana_ramajama",
-      "started_at": "2026-12-16T23:40:03Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "The mind is loud, I'm trying to be louder | Jumping around games as a distraction | !discord !horror !lurk !clip",
-      "url": "https://www.twitch.tv/banana_ramajama"
-    },
     "68909866": {
       "display_name": "PuckThePixieVT",
       "game_name": "Abiotic Factor",
