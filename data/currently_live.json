@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T06:05:09Z",
+  "updated_at": "2026-12-17T06:15:09Z",
   "poll_seconds": 300,
   "live": {
     "160748634": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
       "title": "【ART】♡ Gift for the Robot Birthday Puppy! ♡ !socials !tip",
       "url": "https://www.twitch.tv/celiere"
-    },
-    "243161944": {
-      "display_name": "DracolicheRen",
-      "game_name": "Minecraft",
-      "login": "dracolicheren",
-      "started_at": "2026-12-17T03:34:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
-      "title": "Locking in| !Discord !lurk | 🐉🧟",
-      "url": "https://www.twitch.tv/dracolicheren"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
