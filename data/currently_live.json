@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T01:40:09Z",
+  "updated_at": "2026-12-18T02:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -29,15 +29,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elio_zinn-{width}x{height}.jpg",
       "title": "So be the lobotomy | Lobotomy Corporation",
       "url": "https://www.twitch.tv/elio_zinn"
-    },
-    "1166441997": {
-      "display_name": "VexaraTV",
-      "game_name": "Fears to Fathom - Scratch Creek",
-      "login": "vexaratv",
-      "started_at": "2026-12-17T22:54:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
-      "title": "18+ We're just sillies out here with @riftborne_ ! Will we survive the horror?┊ F2F: Scratch Creek┊ !discord !throne",
-      "url": "https://www.twitch.tv/vexaratv"
     },
     "1380109945": {
       "display_name": "NovaAustralis",
