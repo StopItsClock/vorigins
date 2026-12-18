@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T20:15:10Z",
+  "updated_at": "2026-12-18T20:20:09Z",
   "poll_seconds": 300,
   "live": {
     "835371235": {
       "display_name": "MizuRelictus",
-      "game_name": "ELDEN RING",
+      "game_name": "PANICORE",
       "login": "mizurelictus",
       "started_at": "2026-12-18T14:11:14Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[Elden Ring] Randomized Racing of Remembrances /w @sinsslender",
+      "title": "[PANICORE] The Core is Paniced and so is @riobravo420 & @sinsslender",
       "url": "https://www.twitch.tv/mizurelictus"
     }
   },
