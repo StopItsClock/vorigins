@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T03:05:10Z",
+  "updated_at": "2026-12-18T03:10:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -14,11 +14,11 @@
     },
     "1003296268": {
       "display_name": "Elio_Zinn",
-      "game_name": "Lobotomy Corporation",
+      "game_name": "Risk of Rain 2",
       "login": "elio_zinn",
       "started_at": "2026-12-18T01:05:44Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elio_zinn-{width}x{height}.jpg",
-      "title": "So be the lobotomy | Lobotomy Corporation",
+      "title": "Acolyte dies on stage one due to terrible flying pest related accident | Risk of Rain 2",
       "url": "https://www.twitch.tv/elio_zinn"
     },
     "1380109945": {
