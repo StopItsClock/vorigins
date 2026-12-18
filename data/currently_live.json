@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T01:05:10Z",
+  "updated_at": "2026-12-18T01:10:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+]Rudolph with your nose so bright, could you flip some bricks tonight?",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "1003296268": {
+      "display_name": "Elio_Zinn",
+      "game_name": "Lobotomy Corporation",
+      "login": "elio_zinn",
+      "started_at": "2026-12-18T01:05:44Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elio_zinn-{width}x{height}.jpg",
+      "title": "So be the lobotomy | Lobotomy Corporation",
+      "url": "https://www.twitch.tv/elio_zinn"
     },
     "1166441997": {
       "display_name": "VexaraTV",
