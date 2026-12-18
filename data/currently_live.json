@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T03:10:10Z",
+  "updated_at": "2026-12-18T03:35:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elio_zinn-{width}x{height}.jpg",
       "title": "Acolyte dies on stage one due to terrible flying pest related accident | Risk of Rain 2",
       "url": "https://www.twitch.tv/elio_zinn"
-    },
-    "1380109945": {
-      "display_name": "NovaAustralis",
-      "game_name": "Hollow Knight",
-      "login": "novaaustralis",
-      "started_at": "2026-12-17T23:29:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_novaaustralis-{width}x{height}.jpg",
-      "title": "Guys bug time returns today! [Hollow Knight] !discord !socials !pet",
-      "url": "https://www.twitch.tv/novaaustralis"
     }
   },
   "login_updates": {}
