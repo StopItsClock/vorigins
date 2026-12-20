@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T21:50:10Z",
+  "updated_at": "2026-12-20T22:05:10Z",
   "poll_seconds": 300,
   "live": {
     "63513141": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
       "title": "[Vaulthunters] mincwaf",
       "url": "https://www.twitch.tv/mizurelictus"
+    },
+    "1380109945": {
+      "display_name": "NovaAustralis",
+      "game_name": "Silver Palace",
+      "login": "novaaustralis",
+      "started_at": "2026-12-20T22:03:27Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_novaaustralis-{width}x{height}.jpg",
+      "title": "Let's solve every mystery ever! That's what a good detective does right? [Silver Palace] !discord !socials !pet",
+      "url": "https://www.twitch.tv/novaaustralis"
     }
   },
   "login_updates": {
