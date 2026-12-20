@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T02:35:10Z",
+  "updated_at": "2026-12-20T03:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ collab 🧑‍🍳꒱  Let's see if we can REALLY make GROUP SOUP 🍳 | ft @paultjievt @hayami_m2k @theendeavorz | 🎨🌸 !vgen !DOEscord",
       "url": "https://www.twitch.tv/doeremi_"
-    },
-    "68909866": {
-      "display_name": "PuckThePixieVT",
-      "game_name": "BUCKSHOT ROULETTE",
-      "login": "puckthepixievt",
-      "started_at": "2026-12-20T00:57:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+] Stream where we blow our shii SMOOOOVE off!",
-      "url": "https://www.twitch.tv/puckthepixievt"
     },
     "73150212": {
       "display_name": "XionFox",
