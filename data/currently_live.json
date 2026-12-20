@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T05:35:10Z",
+  "updated_at": "2026-12-20T06:10:09Z",
   "poll_seconds": 300,
-  "live": {
-    "73150212": {
-      "display_name": "XionFox",
-      "game_name": "Minecraft",
-      "login": "xionfox",
-      "started_at": "2026-12-19T23:23:42Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "[Cobblemon] First time making a mob farm!",
-      "url": "https://www.twitch.tv/xionfox"
-    }
-  },
+  "live": {},
   "login_updates": {}
 }
