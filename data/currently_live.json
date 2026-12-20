@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T00:55:10Z",
+  "updated_at": "2026-12-20T01:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Monter Honter messing around | Just a chill day probably not another solo omega... probably | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "68909866": {
+      "display_name": "PuckThePixieVT",
+      "game_name": "BUCKSHOT ROULETTE",
+      "login": "puckthepixievt",
+      "started_at": "2026-12-20T00:57:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
+      "title": "[18+] Stream where we blow our shii SMOOOOVE off!",
+      "url": "https://www.twitch.tv/puckthepixievt"
     },
     "73150212": {
       "display_name": "XionFox",
