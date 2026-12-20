@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T01:25:09Z",
+  "updated_at": "2026-12-20T01:45:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -23,11 +23,11 @@
     },
     "73150212": {
       "display_name": "XionFox",
-      "game_name": "Librarian: Tidy Up the Arcane Library!",
+      "game_name": "Minecraft",
       "login": "xionfox",
       "started_at": "2026-12-19T23:23:42Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "Can we get a new acchievement?. Attempting to 100% Acchievement hunt!",
+      "title": "[Cobblemon] First time making a mob farm!",
       "url": "https://www.twitch.tv/xionfox"
     }
   },
