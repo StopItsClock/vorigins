@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T09:35:10Z",
+  "updated_at": "2026-12-20T10:00:09Z",
   "poll_seconds": 300,
   "live": {
     "835371235": {
@@ -13,5 +13,7 @@
       "url": "https://www.twitch.tv/mizurelictus"
     }
   },
-  "login_updates": {}
+  "login_updates": {
+    "231199835": "onesadtoast"
+  }
 }
