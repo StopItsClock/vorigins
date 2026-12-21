@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T02:10:10Z",
+  "updated_at": "2026-12-21T02:35:10Z",
   "poll_seconds": 300,
   "live": {
     "239191238": {
@@ -23,7 +23,7 @@
     },
     "819211356": {
       "display_name": "AlectoEumenid",
-      "game_name": "Drunken Goddess Reflux",
+      "game_name": "ASMR",
       "login": "alectoeumenid",
       "started_at": "2026-12-20T23:00:32Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
