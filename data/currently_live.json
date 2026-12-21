@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T05:10:09Z",
+  "updated_at": "2026-12-21T05:30:10Z",
   "poll_seconds": 300,
-  "live": {
-    "761873718": {
-      "display_name": "cylinks_owo",
-      "game_name": "Just Chatting",
-      "login": "cylinks_owo",
-      "started_at": "2026-12-21T00:58:48Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cylinks_owo-{width}x{height}.jpg",
-      "title": "MODEL DEBUT!!",
-      "url": "https://www.twitch.tv/cylinks_owo"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
