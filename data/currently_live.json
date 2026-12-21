@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T03:10:10Z",
+  "updated_at": "2026-12-21T03:25:10Z",
   "poll_seconds": 300,
   "live": {
-    "239191238": {
-      "display_name": "RedBladeCrimson",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "login": "redbladecrimson",
-      "started_at": "2026-12-21T00:40:41Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
-      "title": "[FF14 Heavensward] Trying out gunbreaker as we continue the story of beating up dragons!",
-      "url": "https://www.twitch.tv/redbladecrimson"
-    },
     "761873718": {
       "display_name": "cylinks_owo",
       "game_name": "Just Chatting",
