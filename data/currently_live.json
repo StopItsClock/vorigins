@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T06:50:10Z",
+  "updated_at": "2026-12-22T07:25:10Z",
   "poll_seconds": 300,
-  "live": {
-    "73150212": {
-      "display_name": "XionFox",
-      "game_name": "Minecraft",
-      "login": "xionfox",
-      "started_at": "2026-12-22T01:16:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "[Cobblemon] Starting a new world with friends! Gotta Catch em All!",
-      "url": "https://www.twitch.tv/xionfox"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
