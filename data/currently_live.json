@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T05:00:10Z",
+  "updated_at": "2026-12-22T05:10:10Z",
   "poll_seconds": 300,
   "live": {
     "73150212": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[Cobblemon] Starting a new world with friends! Gotta Catch em All!",
       "url": "https://www.twitch.tv/xionfox"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "Devil May Cry 5",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-22T01:01:05Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "Dante, Where Have You Been? {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
     }
   },
   "login_updates": {
