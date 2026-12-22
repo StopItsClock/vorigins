@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T22:00:09Z",
+  "updated_at": "2026-12-22T22:10:09Z",
   "poll_seconds": 300,
   "live": {
+    "119893530": {
+      "display_name": "FrostedPlague7",
+      "game_name": "Minecraft",
+      "login": "frostedplague7",
+      "started_at": "2026-12-22T22:09:28Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
+      "title": "A Storm To Remember | Minecraft |🍧 !socials !cover !yt 🧊 @frostedplague7",
+      "url": "https://www.twitch.tv/frostedplague7"
+    },
     "686234820": {
       "display_name": "miyuwanchan",
       "game_name": "DressMaker",
