@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T21:40:10Z",
+  "updated_at": "2026-12-22T22:00:09Z",
   "poll_seconds": 300,
   "live": {
     "686234820": {
@@ -14,11 +14,11 @@
     },
     "835371235": {
       "display_name": "MizuRelictus",
-      "game_name": "Heroes of the Storm",
+      "game_name": "Noita",
       "login": "mizurelictus",
       "started_at": "2026-12-22T12:32:44Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[HotS] Oldges returnn",
+      "title": "[Noita] Oldges returnn",
       "url": "https://www.twitch.tv/mizurelictus"
     }
   },
