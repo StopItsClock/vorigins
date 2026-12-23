@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T04:55:09Z",
+  "updated_at": "2026-12-23T05:15:10Z",
   "poll_seconds": 300,
   "live": {
     "243161944": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
       "title": "working on scary fnaf map | !Discord !lurk | 🐉🧟",
       "url": "https://www.twitch.tv/dracolicheren"
-    },
-    "686234820": {
-      "display_name": "miyuwanchan",
-      "game_name": "R.E.P.O.",
-      "login": "miyuwanchan",
-      "started_at": "2026-12-22T21:10:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miyuwanchan-{width}x{height}.jpg",
-      "title": "Beep boop its my birth! 🍞BIRTHDAY STREAM! 🍞 | !vorigins !socials",
-      "url": "https://www.twitch.tv/miyuwanchan"
     }
   },
   "login_updates": {
