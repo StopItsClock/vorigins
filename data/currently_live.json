@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T14:25:10Z",
+  "updated_at": "2026-12-23T14:30:10Z",
   "poll_seconds": 300,
   "live": {
     "835371235": {
       "display_name": "MizuRelictus",
-      "game_name": "Path of Exile 2",
+      "game_name": "Minecraft",
       "login": "mizurelictus",
       "started_at": "2026-12-23T12:15:19Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[PoE2] 1st playthrough!",
+      "title": "[Vaulthunters] reaching for the stars",
       "url": "https://www.twitch.tv/mizurelictus"
     }
   },
