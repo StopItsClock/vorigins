@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T05:40:09Z",
+  "updated_at": "2026-12-23T12:20:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "835371235": {
+      "display_name": "MizuRelictus",
+      "game_name": "Path of Exile 2",
+      "login": "mizurelictus",
+      "started_at": "2026-12-23T12:15:19Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
+      "title": "[PoE2] 1st playthrough!",
+      "url": "https://www.twitch.tv/mizurelictus"
+    }
+  },
   "login_updates": {
     "231199835": "onesadtoast"
   }
