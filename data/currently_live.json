@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T19:55:10Z",
+  "updated_at": "2026-12-23T21:25:09Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Witchfire",
+      "login": "banana_ramajama",
+      "started_at": "2026-12-23T21:24:11Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "Witchfire into something | PoE2 or Galatic Racer after | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    }
+  },
   "login_updates": {
     "231199835": "onesadtoast"
   }
