@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T00:50:10Z",
+  "updated_at": "2026-12-23T01:00:10Z",
   "poll_seconds": 300,
   "live": {
     "119893530": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miyuwanchan-{width}x{height}.jpg",
       "title": "Beep boop its my birth! 🍞BIRTHDAY STREAM! 🍞 | !vorigins !socials",
       "url": "https://www.twitch.tv/miyuwanchan"
+    },
+    "1380109945": {
+      "display_name": "NovaAustralis",
+      "game_name": "Big Walk",
+      "login": "novaaustralis",
+      "started_at": "2026-12-23T00:56:47Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_novaaustralis-{width}x{height}.jpg",
+      "title": "Big Walkies for @miyuwanchan's birfday!! [Big Walk] !discord !socials !pet",
+      "url": "https://www.twitch.tv/novaaustralis"
     }
   },
   "login_updates": {
