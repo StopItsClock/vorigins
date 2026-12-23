@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T05:15:10Z",
+  "updated_at": "2026-12-23T05:40:09Z",
   "poll_seconds": 300,
-  "live": {
-    "243161944": {
-      "display_name": "DracolicheRen",
-      "game_name": "Minecraft",
-      "login": "dracolicheren",
-      "started_at": "2026-12-23T03:11:33Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
-      "title": "working on scary fnaf map | !Discord !lurk | 🐉🧟",
-      "url": "https://www.twitch.tv/dracolicheren"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
