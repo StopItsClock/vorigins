@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T21:35:09Z",
+  "updated_at": "2026-12-24T23:05:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "63513141": {
+      "display_name": "Helpinghand97",
+      "game_name": "Persona 5 Royal",
+      "login": "helpinghand97",
+      "started_at": "2026-12-24T23:01:49Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
+      "title": "[Persona 5R] Late night Christmas Eve Stream!",
+      "url": "https://www.twitch.tv/helpinghand97"
+    }
+  },
   "login_updates": {
     "231199835": "onesadtoast"
   }
