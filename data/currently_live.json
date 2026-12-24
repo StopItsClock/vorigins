@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T04:10:10Z",
+  "updated_at": "2026-12-24T04:30:09Z",
   "poll_seconds": 300,
   "live": {
     "243161944": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
       "title": "First time streaming League! | !Discord !lurk | 🐉🧟",
       "url": "https://www.twitch.tv/dracolicheren"
-    },
-    "938069605": {
-      "display_name": "CedarVT",
-      "game_name": "Silver Palace",
-      "login": "cedarvt",
-      "started_at": "2026-12-24T01:56:59Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "Inspector gadget or something like that ~🍂 !discord !merch",
-      "url": "https://www.twitch.tv/cedarvt"
     }
   },
   "login_updates": {
