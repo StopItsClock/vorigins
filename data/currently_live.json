@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T04:30:09Z",
+  "updated_at": "2026-12-24T04:40:10Z",
   "poll_seconds": 300,
-  "live": {
-    "243161944": {
-      "display_name": "DracolicheRen",
-      "game_name": "League of Legends",
-      "login": "dracolicheren",
-      "started_at": "2026-12-24T03:06:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
-      "title": "First time streaming League! | !Discord !lurk | 🐉🧟",
-      "url": "https://www.twitch.tv/dracolicheren"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
