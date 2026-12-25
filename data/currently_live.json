@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T03:45:10Z",
+  "updated_at": "2026-12-25T04:00:10Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
       "display_name": "PuckThePixieVT",
-      "game_name": "Just Chatting",
+      "game_name": "Garry's Mod",
       "login": "puckthepixievt",
       "started_at": "2026-12-25T01:04:10Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
