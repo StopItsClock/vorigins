@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T03:00:10Z",
+  "updated_at": "2026-12-25T03:10:10Z",
   "poll_seconds": 300,
   "live": {
     "68909866": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] my PC is actually cursed go dhelp me i am so scared",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "228334289": {
+      "display_name": "Rams404Vt",
+      "game_name": "Just Chatting",
+      "login": "rams404vt",
+      "started_at": "2026-12-25T03:06:29Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
+      "title": "✨[18+ Eng/Esp] ✨CHRISTMAS HANDCAM✨ !socials !lurk  @rams404vt ✨",
+      "url": "https://www.twitch.tv/rams404vt"
     },
     "761873718": {
       "display_name": "cylinks_owo",
