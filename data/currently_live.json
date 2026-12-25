@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T05:45:10Z",
+  "updated_at": "2026-12-25T06:00:10Z",
   "poll_seconds": 300,
-  "live": {
-    "228334289": {
-      "display_name": "Rams404Vt",
-      "game_name": "Just Chatting",
-      "login": "rams404vt",
-      "started_at": "2026-12-25T03:06:29Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
-      "title": "✨[18+ Eng/Esp] ✨CHRISTMAS HANDCAM✨ !socials !lurk  @rams404vt ✨",
-      "url": "https://www.twitch.tv/rams404vt"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
