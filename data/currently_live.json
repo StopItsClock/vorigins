@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T02:10:10Z",
+  "updated_at": "2026-12-25T02:45:09Z",
   "poll_seconds": 300,
   "live": {
     "63513141": {
@@ -23,7 +23,7 @@
     },
     "761873718": {
       "display_name": "cylinks_owo",
-      "game_name": "Just Chatting",
+      "game_name": "Defilade",
       "login": "cylinks_owo",
       "started_at": "2026-12-25T02:05:25Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cylinks_owo-{width}x{height}.jpg",
