@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T05:40:10Z",
+  "updated_at": "2026-12-26T05:55:09Z",
   "poll_seconds": 300,
-  "live": {
-    "73150212": {
-      "display_name": "XionFox",
-      "game_name": "Minecraft",
-      "login": "xionfox",
-      "started_at": "2026-12-26T00:11:57Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "[Cobblemon] Attempting a Trial Chamber! Merry Christmas Everyone",
-      "url": "https://www.twitch.tv/xionfox"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
