@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T20:05:09Z",
+  "updated_at": "2026-12-26T20:30:10Z",
   "poll_seconds": 300,
   "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Grand Theft Auto VI",
+      "login": "banana_ramajama",
+      "started_at": "2026-12-26T20:25:23Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "I've been told I'm a cryptid | Starting First Playthrough | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    },
     "63513141": {
       "display_name": "Helpinghand97",
       "game_name": "Persona 5 Royal",
