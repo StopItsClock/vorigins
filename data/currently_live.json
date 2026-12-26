@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T20:30:10Z",
+  "updated_at": "2026-12-26T21:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
       "title": "[Persona 5R] I'm going to beat this boss if it is the last thing I do!!",
       "url": "https://www.twitch.tv/helpinghand97"
-    },
-    "835371235": {
-      "display_name": "MizuRelictus",
-      "game_name": "Monster Hunter Wilds",
-      "login": "mizurelictus",
-      "started_at": "2026-12-26T12:19:32Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[MH:WI] Today's goal - Proof of a Hero!",
-      "url": "https://www.twitch.tv/mizurelictus"
     }
   },
   "login_updates": {
