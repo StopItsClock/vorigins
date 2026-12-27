@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T05:00:10Z",
+  "updated_at": "2026-12-27T14:00:09Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "835371235": {
+      "display_name": "MizuRelictus",
+      "game_name": "Minecraft",
+      "login": "mizurelictus",
+      "started_at": "2026-12-27T13:55:44Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
+      "title": "[Vaulthunter] Relaxed gaming - maybe art later",
+      "url": "https://www.twitch.tv/mizurelictus"
+    }
+  },
   "login_updates": {
     "231199835": "onesadtoast"
   }
