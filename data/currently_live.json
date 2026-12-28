@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:00:09Z",
+  "updated_at": "2026-12-28T23:05:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -18,7 +18,7 @@
       "login": "puckthepixievt",
       "started_at": "2026-12-28T22:57:50Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+ Welcome to Pixie FM! Where we play nothing Radioactive by Imagine Dragons",
+      "title": "[18+ Welcome to Pixie FM! Where we play nothing but Radioactive by Imagine Dragons",
       "url": "https://www.twitch.tv/puckthepixievt"
     }
   },
