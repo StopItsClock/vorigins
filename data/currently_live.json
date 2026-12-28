@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T02:15:09Z",
+  "updated_at": "2026-12-28T02:20:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Raising Psychotic level by beating up the animal abusers.  | Starting First Playthrough | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "73150212": {
+      "display_name": "XionFox",
+      "game_name": "Minecraft",
+      "login": "xionfox",
+      "started_at": "2026-12-28T02:15:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
+      "title": "[Cobblemon] Searching for a Nether Fortress! Fox on a great journey",
+      "url": "https://www.twitch.tv/xionfox"
     },
     "239191238": {
       "display_name": "RedBladeCrimson",
