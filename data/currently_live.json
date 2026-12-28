@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T07:05:10Z",
+  "updated_at": "2026-12-28T07:20:10Z",
   "poll_seconds": 300,
-  "live": {
-    "938069605": {
-      "display_name": "CedarVT",
-      "game_name": "Silver Palace",
-      "login": "cedarvt",
-      "started_at": "2026-12-28T03:20:32Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "Red Rose, Oh how you could ruin my life... ~🍂 !discord !merch",
-      "url": "https://www.twitch.tv/cedarvt"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
