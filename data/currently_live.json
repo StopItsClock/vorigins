@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T05:25:10Z",
+  "updated_at": "2026-12-28T05:45:10Z",
   "poll_seconds": 300,
   "live": {
     "73150212": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[Cobblemon] Searching for a Nether Fortress! Fox on a great journey",
       "url": "https://www.twitch.tv/xionfox"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "ASMR",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-28T01:04:02Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "【ASMR】Take A Walk With Me Through The Snow {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
     },
     "938069605": {
       "display_name": "CedarVT",
