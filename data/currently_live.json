@@ -1,18 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T06:05:10Z",
+  "updated_at": "2026-12-29T06:20:09Z",
   "poll_seconds": 300,
-  "live": {
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "R.E.P.O.",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-29T02:09:01Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "New Updates, New Scares {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
-    }
-  },
+  "live": {},
   "login_updates": {
     "231199835": "onesadtoast"
   }
