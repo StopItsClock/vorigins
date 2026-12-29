@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:35:10Z",
+  "updated_at": "2026-12-29T02:40:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -27,7 +27,7 @@
       "login": "cedarvt",
       "started_at": "2026-12-29T02:30:14Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "Do you think Vikings like Tequila? (I'm the viking)~🍂 !discord !merch",
+      "title": "Do you think Vikings like Tequila? (I'm the viking)~🍂 !discord !merch !clip",
       "url": "https://www.twitch.tv/cedarvt"
     }
   },
