@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:10:09Z",
+  "updated_at": "2026-12-29T02:35:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
       "title": "New Updates, New Scares {18+} // !discord !socials //",
       "url": "https://www.twitch.tv/alectoeumenid"
+    },
+    "938069605": {
+      "display_name": "CedarVT",
+      "game_name": "Valheim",
+      "login": "cedarvt",
+      "started_at": "2026-12-29T02:30:14Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
+      "title": "Do you think Vikings like Tequila? (I'm the viking)~🍂 !discord !merch",
+      "url": "https://www.twitch.tv/cedarvt"
     }
   },
   "login_updates": {
