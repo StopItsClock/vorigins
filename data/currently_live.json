@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T22:50:09Z",
+  "updated_at": "2026-12-30T23:00:09Z",
   "poll_seconds": 300,
   "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Grand Theft Auto VI",
+      "login": "banana_ramajama",
+      "started_at": "2026-12-30T22:58:58Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "Beating up animal abusers is pushing me into a psychotic playthrough | First Playthrough | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    },
     "59922801": {
       "display_name": "doeremi_",
       "game_name": "Just Chatting",
@@ -20,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] We on that Goofy Goober Pack! Schedule 1 w/ Kimii!",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "1166441997": {
+      "display_name": "VexaraTV",
+      "game_name": "RESIDENT EVIL: requiem",
+      "login": "vexaratv",
+      "started_at": "2026-12-30T22:55:49Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
+      "title": "I'VE MISSED YOU ALL!! POST CANADA TRIP YAP + RE:9┊ Resident Evil: Requiem┊ !discord !throne",
+      "url": "https://www.twitch.tv/vexaratv"
     }
   },
   "login_updates": {
