@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:50:10Z",
+  "updated_at": "2026-12-30T07:15:09Z",
   "poll_seconds": 300,
   "live": {
     "77176298": {
@@ -29,15 +29,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
       "title": "I like playing toys with my friends",
       "url": "https://www.twitch.tv/a__nubis"
-    },
-    "938069605": {
-      "display_name": "CedarVT",
-      "game_name": "Silver Palace",
-      "login": "cedarvt",
-      "started_at": "2026-12-30T04:00:24Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "GO GO GADGET, PRETTY LADIES!~🍂 !discord !merch !clip",
-      "url": "https://www.twitch.tv/cedarvt"
     }
   },
   "login_updates": {
