@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T23:00:09Z",
+  "updated_at": "2026-12-30T23:30:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] We on that Goofy Goober Pack! Schedule 1 w/ Kimii!",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "73150212": {
+      "display_name": "XionFox",
+      "game_name": "Minecraft",
+      "login": "xionfox",
+      "started_at": "2026-12-30T23:28:13Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
+      "title": "[Cobblemon] Attempting to make an automatic Gold Farm!",
+      "url": "https://www.twitch.tv/xionfox"
     },
     "1166441997": {
       "display_name": "VexaraTV",
