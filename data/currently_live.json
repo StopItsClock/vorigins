@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T08:10:10Z",
+  "updated_at": "2026-12-30T20:15:10Z",
   "poll_seconds": 300,
-  "live": {},
+  "live": {
+    "59922801": {
+      "display_name": "doeremi_",
+      "game_name": "Just Chatting",
+      "login": "doeremi_",
+      "started_at": "2026-12-30T20:10:34Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
+      "title": "꒰ goodbye 2026 ꒱ last stream of the year. . . can you believe it ?! | 🎨🌸 !vgen !DOEscord",
+      "url": "https://www.twitch.tv/doeremi_"
+    }
+  },
   "login_updates": {
     "231199835": "onesadtoast"
   }
