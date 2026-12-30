@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T03:55:10Z",
+  "updated_at": "2026-12-30T04:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
       "display_name": "Banana_Ramajama",
-      "game_name": "Minecraft",
+      "game_name": "Destiny 2",
       "login": "banana_ramajama",
       "started_at": "2026-12-29T21:42:00Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "Working on forever world | This energy drink is doing nothing | !discord !horror !lurk !clip",
+      "title": "Killing time and shootin the shiz | This energy drink is doing nothing | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
     },
     "77176298": {
@@ -47,6 +47,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_a__nubis-{width}x{height}.jpg",
       "title": "I like playing toys with my friends",
       "url": "https://www.twitch.tv/a__nubis"
+    },
+    "938069605": {
+      "display_name": "CedarVT",
+      "game_name": "Silver Palace",
+      "login": "cedarvt",
+      "started_at": "2026-12-30T04:00:24Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
+      "title": "GO GO GADGET, PRETTY LADIES!~🍂 !discord !merch !clip",
+      "url": "https://www.twitch.tv/cedarvt"
     }
   },
   "login_updates": {
