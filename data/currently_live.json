@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T03:00:10Z",
+  "updated_at": "2026-12-30T03:10:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
       "display_name": "Banana_Ramajama",
-      "game_name": "Digimon Story: Cyber Sleuth",
+      "game_name": "Minecraft",
       "login": "banana_ramajama",
       "started_at": "2026-12-29T21:42:00Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "Hackers Memory first playthrough  | This energy drink is doing nothing | !discord !horror !lurk !clip",
+      "title": "Working on forever world | This energy drink is doing nothing | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
     },
     "77176298": {
