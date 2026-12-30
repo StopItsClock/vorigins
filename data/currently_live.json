@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T22:30:09Z",
+  "updated_at": "2026-12-30T22:50:09Z",
   "poll_seconds": 300,
   "live": {
     "59922801": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_doeremi_-{width}x{height}.jpg",
       "title": "꒰ goodbye 2026 ꒱ last stream of the year. . . can you believe it ?! | 🎨🌸 !vgen !DOEscord",
       "url": "https://www.twitch.tv/doeremi_"
+    },
+    "68909866": {
+      "display_name": "PuckThePixieVT",
+      "game_name": "Schedule I",
+      "login": "puckthepixievt",
+      "started_at": "2026-12-30T22:46:25Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
+      "title": "[18+] We on that Goofy Goober Pack! Schedule 1 w/ Kimii!",
+      "url": "https://www.twitch.tv/puckthepixievt"
     }
   },
   "login_updates": {
