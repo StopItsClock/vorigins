@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T22:10:10Z",
+  "updated_at": "2026-12-31T22:20:10Z",
   "poll_seconds": 300,
   "live": {
     "243161944": {
@@ -14,11 +14,11 @@
     },
     "835371235": {
       "display_name": "MizuRelictus",
-      "game_name": "Dead by Daylight",
+      "game_name": "Special Events",
       "login": "mizurelictus",
       "started_at": "2026-12-31T11:59:29Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
-      "title": "[DbD] sending 2026 to the entity~",
+      "title": "Hab New Yer",
       "url": "https://www.twitch.tv/mizurelictus"
     }
   },
