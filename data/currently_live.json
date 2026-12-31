@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T23:00:10Z",
+  "updated_at": "2026-12-31T23:05:09Z",
   "poll_seconds": 300,
   "live": {
+    "58276005": {
+      "display_name": "Banana_Ramajama",
+      "game_name": "Grand Theft Auto VI",
+      "login": "banana_ramajama",
+      "started_at": "2026-12-31T23:01:06Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
+      "title": "Happy New Year~ | First Playthrough, minecraft later | !discord !horror !lurk !clip",
+      "url": "https://www.twitch.tv/banana_ramajama"
+    },
     "835371235": {
       "display_name": "MizuRelictus",
       "game_name": "Special Events",
