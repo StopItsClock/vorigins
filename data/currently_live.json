@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T11:55:10Z",
+  "updated_at": "2026-12-31T12:00:10Z",
   "poll_seconds": 300,
   "live": {
-    "160748634": {
-      "display_name": "celiere",
-      "game_name": "Art",
-      "login": "celiere",
-      "started_at": "2026-12-31T04:06:34Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
-      "title": "【Petit Planet】♡ Let's explore planets and decorate!!! ♡ !socials !tip",
-      "url": "https://www.twitch.tv/celiere"
+    "835371235": {
+      "display_name": "MizuRelictus",
+      "game_name": "Special Events",
+      "login": "mizurelictus",
+      "started_at": "2026-12-31T11:59:29Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mizurelictus-{width}x{height}.jpg",
+      "title": "Long stream to send off the year with, so much silliness will be had",
+      "url": "https://www.twitch.tv/mizurelictus"
     }
   },
   "login_updates": {
