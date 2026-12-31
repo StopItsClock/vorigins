@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T05:45:10Z",
+  "updated_at": "2026-12-31T06:05:10Z",
   "poll_seconds": 300,
   "live": {
     "73150212": {
@@ -29,24 +29,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
       "title": "Cleaning up the sewers | !Discord !lurk | 🐉🧟",
       "url": "https://www.twitch.tv/dracolicheren"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "You and Me and Her: A Love Story",
-      "login": "alectoeumenid",
-      "started_at": "2026-12-31T01:00:08Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "She's Watching Our Every Move || Miyuki's True Ending || {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
-    },
-    "938069605": {
-      "display_name": "CedarVT",
-      "game_name": "Silver Palace",
-      "login": "cedarvt",
-      "started_at": "2026-12-30T23:58:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
-      "title": "GO GO GADGET, PRETTY LADIES!~🍂 !discord !merch !clip",
-      "url": "https://www.twitch.tv/cedarvt"
     }
   },
   "login_updates": {
