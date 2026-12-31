@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T06:55:10Z",
+  "updated_at": "2026-12-31T07:20:10Z",
   "poll_seconds": 300,
   "live": {
-    "73150212": {
-      "display_name": "XionFox",
-      "game_name": "Minecraft",
-      "login": "xionfox",
-      "started_at": "2026-12-30T23:28:13Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
-      "title": "[Cobblemon] Attempting to make an automatic Gold Farm!",
-      "url": "https://www.twitch.tv/xionfox"
-    },
     "160748634": {
       "display_name": "celiere",
       "game_name": "Petit Planet",
