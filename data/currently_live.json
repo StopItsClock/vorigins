@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T03:45:10Z",
+  "updated_at": "2026-12-31T04:10:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[Cobblemon] Attempting to make an automatic Gold Farm!",
       "url": "https://www.twitch.tv/xionfox"
+    },
+    "160748634": {
+      "display_name": "celiere",
+      "game_name": "Petit Planet",
+      "login": "celiere",
+      "started_at": "2026-12-31T04:06:34Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_celiere-{width}x{height}.jpg",
+      "title": "【Petit Planet】♡ Let's explore planets and decorate!!! ♡ !socials !tip",
+      "url": "https://www.twitch.tv/celiere"
     },
     "243161944": {
       "display_name": "DracolicheRen",
