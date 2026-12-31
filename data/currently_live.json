@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T00:55:10Z",
+  "updated_at": "2026-12-31T01:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -30,6 +30,15 @@
       "title": "[Cobblemon] Attempting to make an automatic Gold Farm!",
       "url": "https://www.twitch.tv/xionfox"
     },
+    "819211356": {
+      "display_name": "AlectoEumenid",
+      "game_name": "Just Chatting",
+      "login": "alectoeumenid",
+      "started_at": "2026-12-31T01:00:08Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
+      "title": "She's Watching Our Every Move || Aoi's True Ending || {18+} // !discord !socials //",
+      "url": "https://www.twitch.tv/alectoeumenid"
+    },
     "938069605": {
       "display_name": "CedarVT",
       "game_name": "Silver Palace",
@@ -38,15 +47,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
       "title": "GO GO GADGET, PRETTY LADIES!~🍂 !discord !merch !clip",
       "url": "https://www.twitch.tv/cedarvt"
-    },
-    "1166441997": {
-      "display_name": "VexaraTV",
-      "game_name": "RESIDENT EVIL: requiem",
-      "login": "vexaratv",
-      "started_at": "2026-12-30T22:55:49Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vexaratv-{width}x{height}.jpg",
-      "title": "I'VE MISSED YOU ALL!! POST CANADA TRIP YAP + RE:9┊ Resident Evil: Requiem┊ !discord !throne",
-      "url": "https://www.twitch.tv/vexaratv"
     }
   },
   "login_updates": {
