@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T02:05:10Z",
+  "updated_at": "2026-12-31T02:10:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Beating up animal abusers is pushing me into a psychotic playthrough | First Playthrough | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "68909866": {
-      "display_name": "PuckThePixieVT",
-      "game_name": "Schedule I",
-      "login": "puckthepixievt",
-      "started_at": "2026-12-30T22:46:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+] We on that Goofy Goober Pack! Schedule 1 w/ Kimii!",
-      "url": "https://www.twitch.tv/puckthepixievt"
     },
     "73150212": {
       "display_name": "XionFox",
