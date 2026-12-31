@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T23:30:10Z",
+  "updated_at": "2026-12-31T00:00:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -38,6 +38,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[Cobblemon] Attempting to make an automatic Gold Farm!",
       "url": "https://www.twitch.tv/xionfox"
+    },
+    "938069605": {
+      "display_name": "CedarVT",
+      "game_name": "Silver Palace",
+      "login": "cedarvt",
+      "started_at": "2026-12-30T23:58:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cedarvt-{width}x{height}.jpg",
+      "title": "GO GO GADGET, PRETTY LADIES!~🍂 !discord !merch !clip",
+      "url": "https://www.twitch.tv/cedarvt"
     },
     "1166441997": {
       "display_name": "VexaraTV",
