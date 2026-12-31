@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T02:45:10Z",
+  "updated_at": "2026-12-31T03:15:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[Cobblemon] Attempting to make an automatic Gold Farm!",
       "url": "https://www.twitch.tv/xionfox"
+    },
+    "243161944": {
+      "display_name": "DracolicheRen",
+      "game_name": "Sinister Turmoil: Sewers",
+      "login": "dracolicheren",
+      "started_at": "2026-12-31T03:12:05Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
+      "title": "Cleaning up the sewers | !Discord !lurk | 🐉🧟",
+      "url": "https://www.twitch.tv/dracolicheren"
     },
     "819211356": {
       "display_name": "AlectoEumenid",
