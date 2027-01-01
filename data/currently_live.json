@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T22:15:10Z",
+  "updated_at": "2027-01-01T22:30:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Insert I havent streamed since last year joke here | First Playthrough, minecraft later | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "63513141": {
-      "display_name": "Helpinghand97",
-      "game_name": "Persona 5 Royal",
-      "login": "helpinghand97",
-      "started_at": "2027-01-01T20:01:55Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_helpinghand97-{width}x{height}.jpg",
-      "title": "[Persona 5R] Already Sick of 2027. New World Record!",
-      "url": "https://www.twitch.tv/helpinghand97"
     }
   },
   "login_updates": {
