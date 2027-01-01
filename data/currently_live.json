@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T01:50:10Z",
+  "updated_at": "2027-01-01T01:55:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,6 +11,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Happy New Year~ | First Playthrough, minecraft later | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
+    },
+    "761873718": {
+      "display_name": "cylinks_owo",
+      "game_name": "Just Chatting",
+      "login": "cylinks_owo",
+      "started_at": "2027-01-01T01:54:25Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cylinks_owo-{width}x{height}.jpg",
+      "title": "HAPPY NEW YEARS✨",
+      "url": "https://www.twitch.tv/cylinks_owo"
     }
   },
   "login_updates": {
