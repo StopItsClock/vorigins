@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T04:30:10Z",
+  "updated_at": "2027-01-01T04:55:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,15 +20,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xionfox-{width}x{height}.jpg",
       "title": "[New Years] Letting go of 2026 and welcoming in 2027. Happy New Years!",
       "url": "https://www.twitch.tv/xionfox"
-    },
-    "761873718": {
-      "display_name": "cylinks_owo",
-      "game_name": "Drunken Goddess Reflux",
-      "login": "cylinks_owo",
-      "started_at": "2027-01-01T01:54:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cylinks_owo-{width}x{height}.jpg",
-      "title": "HAPPY NEW YEARS✨",
-      "url": "https://www.twitch.tv/cylinks_owo"
     }
   },
   "login_updates": {
