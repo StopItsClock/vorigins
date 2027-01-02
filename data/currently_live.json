@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T04:40:10Z",
+  "updated_at": "2027-01-02T05:00:10Z",
   "poll_seconds": 300,
   "live": {
-    "119893530": {
-      "display_name": "FrostedPlague7",
-      "game_name": "Super Battle Golf",
-      "login": "frostedplague7",
-      "started_at": "2027-01-02T02:12:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frostedplague7-{width}x{height}.jpg",
-      "title": "This Is War... | Friendmas |🍧 !socials !cover !yt 🧊 @frostedplague7",
-      "url": "https://www.twitch.tv/frostedplague7"
-    },
     "243161944": {
       "display_name": "DracolicheRen",
       "game_name": "Barony",
@@ -20,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dracolicheren-{width}x{height}.jpg",
       "title": "Back in the dungeon! Ft. @EepySoma | !Discord !lurk | 🐉🧟",
       "url": "https://www.twitch.tv/dracolicheren"
-    },
-    "819211356": {
-      "display_name": "AlectoEumenid",
-      "game_name": "Devil May Cry 5",
-      "login": "alectoeumenid",
-      "started_at": "2027-01-02T01:00:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
-      "title": "The Mysterious One Isn't So Mysterious Anymore {18+} // !discord !socials //",
-      "url": "https://www.twitch.tv/alectoeumenid"
     }
   },
   "login_updates": {
