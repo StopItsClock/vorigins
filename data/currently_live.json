@@ -1,17 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T04:15:09Z",
+  "updated_at": "2027-01-02T04:40:10Z",
   "poll_seconds": 300,
   "live": {
-    "58276005": {
-      "display_name": "Banana_Ramajama",
-      "game_name": "Grand Theft Auto VI",
-      "login": "banana_ramajama",
-      "started_at": "2027-01-01T22:11:35Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
-      "title": "Insert I havent streamed since last year joke here | First Playthrough, minecraft later | !discord !horror !lurk !clip",
-      "url": "https://www.twitch.tv/banana_ramajama"
-    },
     "119893530": {
       "display_name": "FrostedPlague7",
       "game_name": "Super Battle Golf",
