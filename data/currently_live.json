@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T00:10:10Z",
+  "updated_at": "2027-01-02T00:35:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -29,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
       "title": "✨[18+ Eng/Esp] ✨We watch scary stuff✨ !socials !lurk  @rams404vt ✨",
       "url": "https://www.twitch.tv/rams404vt"
+    },
+    "239191238": {
+      "display_name": "RedBladeCrimson",
+      "game_name": "Splatoon RAIDERS",
+      "login": "redbladecrimson",
+      "started_at": "2027-01-02T00:30:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
+      "title": "What if things went all splatoon! Playing Splatoon Raiders for the first time! No spoliers!",
+      "url": "https://www.twitch.tv/redbladecrimson"
     }
   },
   "login_updates": {
