@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T01:00:09Z",
+  "updated_at": "2027-01-02T01:05:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -30,11 +30,20 @@
       "title": "What if things went all splatoon! Playing Splatoon Raiders for the first time! No spoliers!",
       "url": "https://www.twitch.tv/redbladecrimson"
     },
+    "819211356": {
+      "display_name": "AlectoEumenid",
+      "game_name": "Just Chatting",
+      "login": "alectoeumenid",
+      "started_at": "2027-01-02T01:00:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alectoeumenid-{width}x{height}.jpg",
+      "title": "The Mysterious One Isn't So Mysterious Anymore {18+} // !discord !socials //",
+      "url": "https://www.twitch.tv/alectoeumenid"
+    },
     "855636522": {
       "display_name": "RootedMoon1506",
       "game_name": "Valheim",
       "login": "rootedmoon1506",
-      "started_at": "2027-01-02T00:57:09Z",
+      "started_at": "2027-01-02T01:04:21Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rootedmoon1506-{width}x{height}.jpg",
       "title": "GO TO HELL (In valheim) w/ @preciousangelwings @shado_wisp @dolphin_squad5",
       "url": "https://www.twitch.tv/rootedmoon1506"
