@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T23:35:10Z",
+  "updated_at": "2027-01-02T00:10:10Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -20,6 +20,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
       "title": "[18+] First stream of the year! Let's chat!",
       "url": "https://www.twitch.tv/puckthepixievt"
+    },
+    "228334289": {
+      "display_name": "Rams404Vt",
+      "game_name": "Just Chatting",
+      "login": "rams404vt",
+      "started_at": "2027-01-02T00:07:42Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rams404vt-{width}x{height}.jpg",
+      "title": "✨[18+ Eng/Esp] ✨We watch scary stuff✨ !socials !lurk  @rams404vt ✨",
+      "url": "https://www.twitch.tv/rams404vt"
     }
   },
   "login_updates": {
