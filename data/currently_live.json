@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T00:35:10Z",
+  "updated_at": "2027-01-02T01:00:09Z",
   "poll_seconds": 300,
   "live": {
     "58276005": {
@@ -11,15 +11,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_banana_ramajama-{width}x{height}.jpg",
       "title": "Insert I havent streamed since last year joke here | First Playthrough, minecraft later | !discord !horror !lurk !clip",
       "url": "https://www.twitch.tv/banana_ramajama"
-    },
-    "68909866": {
-      "display_name": "PuckThePixieVT",
-      "game_name": "Just Chatting",
-      "login": "puckthepixievt",
-      "started_at": "2027-01-01T23:01:50Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_puckthepixievt-{width}x{height}.jpg",
-      "title": "[18+] First stream of the year! Let's chat!",
-      "url": "https://www.twitch.tv/puckthepixievt"
     },
     "228334289": {
       "display_name": "Rams404Vt",
@@ -38,6 +29,15 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_redbladecrimson-{width}x{height}.jpg",
       "title": "What if things went all splatoon! Playing Splatoon Raiders for the first time! No spoliers!",
       "url": "https://www.twitch.tv/redbladecrimson"
+    },
+    "855636522": {
+      "display_name": "RootedMoon1506",
+      "game_name": "Valheim",
+      "login": "rootedmoon1506",
+      "started_at": "2027-01-02T00:57:09Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rootedmoon1506-{width}x{height}.jpg",
+      "title": "GO TO HELL (In valheim) w/ @preciousangelwings @shado_wisp @dolphin_squad5",
+      "url": "https://www.twitch.tv/rootedmoon1506"
     }
   },
   "login_updates": {
